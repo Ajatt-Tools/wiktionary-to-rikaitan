@@ -4,7 +4,6 @@
 - Dictionaries made for non-Rikaitan formats may also contain this simplified Rikaitan-side [css](https://github.com/Ajatt-Tools/wiktionary-to-rikaitan/blob/main/assets/styles/styles_rikaitan.css).
 - The original Rikaitan-side css can be found at this [folder](https://github.com/Ajatt-Tools/rikaitan/tree/main/ext/css), with secret css variables like `--text-color` at [material.css](https://github.com/Ajatt-Tools/rikaitan/blob/main/ext/css/material.css). Note that these variables will not work in Anki because Rikaitan does not support their extraction, and adding fallbacks in `styles.css` may interfere with the user theme.
 - Rikaitan documentation contains [themes](https://rikaitan.github.io/tools-resources/#themes) and how to set them up.
-- The sunset Yomichan has a still mostly valid [guide](https://tatsumoto.neocities.org/yomicss/) on how to customize css.
 
 ## Customize css
 
@@ -18,7 +17,7 @@ To add some custom css, follow the instructions from this [issue](https://github
 
 ---
 
-The first thing to know, if you want the css to only affect a `wtr` dictionary, is to preface every declaration with: 
+The first thing to know, if you want the css to only affect a `wtr` dictionary, is to preface every declaration with:
 
 ```css
 [data-dictionary="dictionary-name"]
