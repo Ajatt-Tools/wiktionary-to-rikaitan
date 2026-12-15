@@ -1,11 +1,35 @@
-site_name: wtr
+site_name: Wiktionary to Rikaitan
+site_url: https://ajatt-tools.github.io/wiktionary-to-rikaitan/
+site_description: Download Wiktionary dictionaries for Rikaitan and MDict or build your own with wtr.
+site_author: Ajatt-Tools and contributors
+repo_url: https://github.com/Ajatt-Tools/wiktionary-to-rikaitan
+repo_name: wiktionary-to-rikaitan
+nav:
+  - Overview: index.md
+  - Download: download.md
+  - Import: import.md
+  - Updates: update.md
+  - Languages: language.md
+  - Dictionaries: dictionaries.md
+  - Formats: formats.md
+  - Tags: tags.md
+  - Styling: css.md
+  - Testing: tests.md
+  - Releases: release.md
 theme:
   name: material
+  # Keep the existing download table styles with Zensical's classic layout.
+  # https://zensical.org/docs/setup/basics/
+  variant: classic
+  language: en
+  icon:
+    repo: fontawesome/brands/github
   features:
-    - navigation.instant
-    - navigation.instant.prefetch
-    - navigation.tracking
-    - toc.integrate
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
     - content.code.copy
   palette:
     # https://squidfunk.github.io/mkdocs-material/setup/changing-the-colors/#automatic-light-dark-mode
@@ -23,8 +47,6 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to system preference
-repo_url: https://github.com/Ajatt-Tools/wiktionary-to-rikaitan
-repo_name: wiktionary-to-rikaitan
 plugins:
   - search
 markdown_extensions:
@@ -33,12 +55,9 @@ markdown_extensions:
       permalink: true
   - attr_list
   # Highlight the console blocks
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
   - pymdownx.superfences
-validation:
-  omitted_files: warn
-  absolute_links: warn
-  unrecognized_links: warn
-  anchors: warn
 
 extra_javascript:
   - javascripts/download.js
