@@ -14,11 +14,14 @@ hf *args:
 
 docs-serve:
   python3 scripts/generate_docs.py
-  .venv/bin/zensical serve
+  scripts/setup_zensical.sh
 
+# Temporary workaround until Zensical supports gh-deploy. Remove the gh dependency then.
+# The workflow regenerates the pages from remote main, so push release metadata first.
+# https://cli.github.com/manual/gh_workflow_run
 docs-publish:
   python3 scripts/generate_docs.py
-  .venv/bin/zensical gh-deploy
+  gh workflow run zensical.yml --repo Ajatt-Tools/wiktionary-to-rikaitan --ref main
 
 # Add a word to the testsuite
 add fr to word:
