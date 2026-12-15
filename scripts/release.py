@@ -39,8 +39,10 @@ from fnmatch import fnmatchcase
 from pathlib import Path
 from typing import Literal
 
+import httpx2
 from dotenv import load_dotenv
 from huggingface_hub import HfApi, RepoFile, whoami
+from huggingface_hub.errors import HfHubHTTPError
 
 REPO_ID_HF = "tatsumoto/wtr-release"
 REPO_HF = f"https://huggingface.co/datasets/{REPO_ID_HF}"
@@ -51,6 +53,10 @@ ALLOW_PATTERNS = {"dict": "*.zip"}
 
 type CmdTy = Literal["publish", "squash", "tag"]
 type TagCmdTy = Literal["list", "create", "delete"]
+
+
+class ReleaseError(Exception):
+    """A release operation failed and requires user intervention."""
 
 
 @dataclass
@@ -272,7 +278,17 @@ def upload_to_huggingface() -> None:
     print(f"Upload {dict_dir} ({human_size_of(dict_dir)}) to {REPO_ID_HF}?")
     double_check()
 
-    upload_release(api, version)
+    # A read-only token can pass login but fail when the Hub prepares the upload.
+    try:
+        upload_release(api, version)
+    except HfHubHTTPError as error:
+        if error.response.status_code != httpx2.codes.FORBIDDEN:
+            raise
+        raise ReleaseError(
+            f"Upload denied. Check that your token has write access to {REPO_ID_HF}.\n"
+            "Manage your tokens at https://huggingface.co/settings/tokens\n"
+            "Update HF_TOKEN in .env or your shell and retry."
+        ) from error
     print(f"Upload complete @ {REPO_HF}")
 
     # Upload README and logs at root, and also to the latest folder.
@@ -405,4 +421,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ReleaseError as error:
+        sys.exit(f"✗ {error}")
