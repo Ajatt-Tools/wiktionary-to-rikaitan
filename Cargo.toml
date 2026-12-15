@@ -29,7 +29,7 @@ serde_json = { version = "1.0.151", default-features = false, features = ["std"]
 tracing = { version = "0.1.44" }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter", "chrono"] }
 unicode-normalization = "0.1.25"
-zip = { version = "8.6.0", default-features = false, features = ["deflate"] }
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
 
 # Optional
 
