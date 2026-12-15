@@ -2,6 +2,7 @@
 /site
 /.venv/
 /.cache/
+.idea
 
 # There should not be code/assets in data
 /data
