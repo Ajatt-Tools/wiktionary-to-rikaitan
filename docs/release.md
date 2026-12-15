@@ -11,7 +11,11 @@ $ cargo run -r -- release --format rikaitan,mdict
 $ just hf publish
 ```
 
-`hf publish` moves `data/{dict,index}` into `data/release`, uploads both to `latest/`, then tags that commit with the release date. Only the zips of `dict/` are uploaded: the mdict ones are stored in a `mdict/` folder next to the rikaitan zip of the pair.
+Install [uv](https://docs.astral.sh/uv/) and set `HF_TOKEN` in your environment or the repository's `.env` file.
+Run `scripts/release.py --help` from the repository root to see the commands.
+uv installs the script's dependencies automatically. `just hf publish` runs the same publisher.
+
+`scripts/release.py publish` moves `data/{dict,index}` into `data/release`, uploads both to `latest/`, then tags that commit with the release date. Only the zips of `dict/` are uploaded: the mdict ones are stored in a `mdict/` folder next to the rikaitan zip of the pair.
 
 The release writes one `docs/release_metadata_<format>.json` per format it built, each with the date of the release, which is what the [download](download.md) page reads. A format left out of a release keeps the metadata (and the date) of the last release that made it.
 
