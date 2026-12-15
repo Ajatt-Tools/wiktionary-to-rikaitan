@@ -71,7 +71,7 @@ pub fn get_index(
   "format": 3,
   "revision": "{current_date}",
   "sequenced": true,
-  "author": "wtr contributors",
+  "author": "Ajatt-Tools and contributors",
   "url": "https://github.com/Ajatt-Tools/wiktionary-to-rikaitan",
   "description": "Dictionaries for various language pairs generated from Wiktionary data, via Kaikki and wtr.",
   "attribution": "https://kaikki.org/",
