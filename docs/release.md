@@ -15,6 +15,10 @@ Install [uv](https://docs.astral.sh/uv/) and set `HF_TOKEN` in your environment 
 Run `scripts/release.py --help` from the repository root to see the commands.
 uv installs the script's dependencies automatically. `just hf publish` runs the same publisher.
 
+Publishing requires [a token](https://huggingface.co/settings/tokens) with write access to `tatsumoto/wtr-release`.
+If you see HTTP 403, check those permissions. An exported `HF_TOKEN` takes precedence over `.env`.
+Retry with `scripts/release.py publish` to reuse the files in `data/release/`.
+
 `scripts/release.py publish` moves `data/{dict,index}` into `data/release`, uploads both to `latest/`, then tags that commit with the release date. Only the zips of `dict/` are uploaded: the mdict ones are stored in a `mdict/` folder next to the rikaitan zip of the pair.
 
 The release writes one `docs/release_metadata_<format>.json` per format it built, each with the date of the release, which is what the [download](download.md) page reads. A format left out of a release keeps the metadata (and the date) of the last release that made it.
