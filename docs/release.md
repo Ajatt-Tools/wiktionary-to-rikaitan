@@ -8,7 +8,7 @@ $ cargo run -r -- release
 $ cargo run -r -- release --format rikaitan,mdict
 
 # Uploads them to hugging face
-$ just hf publish
+$ scripts/release.py publish
 ```
 
 Install [uv](https://docs.astral.sh/uv/) and set `HF_TOKEN` in your environment or the repository's `.env` file.

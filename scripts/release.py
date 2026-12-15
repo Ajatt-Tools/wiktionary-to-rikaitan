@@ -1,7 +1,19 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.13"
+# dependencies = [
+#     "huggingface-hub==2.7.0",
+#     "python-dotenv==1.2.4",
+# ]
+# ///
+# Copyright: Ajatt-Tools and contributors; https://github.com/Ajatt-Tools
+# License: GNU AGPL, version 3 or later; http://www.gnu.org/licenses/agpl.html
+
 """Publish a release made with `wtr release` to huggingface.
 
-Uploading to the hub requires:
-pip install python-dotenv huggingface-hub
+Run `scripts/release.py --help` from the repository root.
+uv installs the inline dependencies separately from the documentation environment.
+https://docs.astral.sh/uv/guides/scripts/
 
 ---
 

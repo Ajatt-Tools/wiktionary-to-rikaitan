@@ -10,7 +10,7 @@ update *args:
 # Hugging Face commands for a release made with release.rs.
 # Run 'just hf --help' for the full command list.
 hf *args:
-  python3 scripts/release.py {{args}}
+  scripts/release.py {{args}}
 
 docs-serve:
   python3 scripts/generate_docs.py
