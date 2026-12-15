@@ -94,7 +94,7 @@ def generate_language_page(all_langs, editions) -> str:
 
 For a list of **targets** supported by the English edition, see [here](https://kaikki.org/dictionary/).
 
-For a list of supported languages by Rikaitan, see [here](https://rikaitan.github.io/supported-languages/). If it is outdated, refer to [here](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/master/ext/js/language/language-descriptors.js).
+For a list of supported languages by Rikaitan, see [here](https://rikaitan.github.io/supported-languages/). If it is outdated, refer to [here](https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/js/language/language-descriptors.js).
 
 If a language supported by us is not supported by Rikaitan, you can add basic Rikaitan support by submitting a pull request to Rikaitan, similar to [this](https://github.com/Ajatt-Tools/rikaitan/commit/c0abb9e98a15aeb6b6f8f6e2d91fe5e54240b54a). A more detailed guide can be found [here](https://github.com/Ajatt-Tools/rikaitan/blob/main/docs/development/language-features.md).
 

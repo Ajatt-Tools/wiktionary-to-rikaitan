@@ -145,7 +145,7 @@ def build_valid_rules_rs(res: dict[str, Conditions], out_path: Path) -> None:
         # for ident, name in sorted(all_conditions.items()):
         #     langs = ", ".join(sorted(ident_langs[ident]))
         #     sources = " ".join(
-        #         f"[{path.split('/')[-1]}]({REPO_URL}/blob/master/{path})"
+        #         f"[{path.split('/')[-1]}]({REPO_URL}/blob/main/{path})"
         #         for path in sorted(set(ident_paths[ident]))
         #     )
         #     w(f"//! | `{ident}` | {langs} | {name} | {sources} |\n")

@@ -29,7 +29,7 @@ pub fn write_stardict(_: &Options, pm: &PathManager, ydict: RikaitanDict) -> Res
 // Build a Glossary out of the html rendered by StardictRenderer
 fn build_glossary(dict_name: &str, ydict: RikaitanDict) -> Glossary {
     // We don't need to sort entries it since rikaigloss does it on write:
-    // https://github.com/Ajatt-Tools/rikaigloss/blob/master/src/formats/stardict/writer.rs#L66
+    // https://github.com/Ajatt-Tools/rikaigloss/blob/29add6978367b551ac843a5e6bdb5865e012ff71/src/formats/stardict/writer.rs#L71-L75
     let entries = build_entries::<StardictRenderer>(ydict);
 
     let mut info = GlossaryInfo::new();

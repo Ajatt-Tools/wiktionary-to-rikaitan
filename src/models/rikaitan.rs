@@ -4,7 +4,7 @@
 //!
 //! Ported from the typescript [rikaitan-dict-builder] library. See also the [spec].
 //!
-//! [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/tree/master/src/types/rikaitan
+//! [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/tree/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan
 //! [spec]: https://github.com/Ajatt-Tools/rikaitan/tree/main/ext/data/schemas
 
 use serde::ser::{SerializeStruct, SerializeTuple, Serializer};
@@ -133,7 +133,7 @@ impl RikaitanEntry {
 //
 /// A term information (in the ts model). See [rikaitan-dict-builder] and the [spec].
 ///
-/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/master/src/types/rikaitan/termbank.ts#L159
+/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan/termbank.ts#L159
 /// [spec]: https://github.com/Ajatt-Tools/rikaitan/blob/main/ext/data/schemas/dictionary-term-bank-v3-schema.json
 #[derive(Debug, Clone)]
 pub struct TermBankEntry {
@@ -243,7 +243,7 @@ impl Serialize for TermBankEntryForm {
 ///
 /// Trivial enum. There are other variants that we don't use.
 ///
-/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/master/src/types/rikaitan/termbankmeta.ts#L49
+/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan/termbankmeta.ts#L49
 #[derive(Debug, Serialize, Clone)]
 #[serde(untagged)]
 pub enum TermMetaBankEntry {
@@ -252,7 +252,7 @@ pub enum TermMetaBankEntry {
 
 // https://github.com/Ajatt-Tools/rikaitan/blob/f271fc0da3e55a98fa91c9834d75fccc96deae27/ext/data/schemas/dictionary-term-meta-bank-v3-schema.json
 //
-// https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/master/src/types/rikaitan/termbankmeta.ts
+// https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan/termbankmeta.ts
 #[derive(Debug, Clone)]
 pub struct TermPhoneticTranscription {
     pub term: String,
@@ -297,7 +297,7 @@ pub struct Ipa {
 
 /// A structured content node. See [rikaitan-dict-builder].
 ///
-/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/master/src/types/rikaitan/termbank.ts#L91
+/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan/termbank.ts#L91
 #[derive(Debug, Serialize, Clone)]
 #[serde(untagged)]
 pub enum Node {
@@ -512,7 +512,7 @@ impl Serialize for BacklinkContent {
     }
 }
 
-// https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/master/src/types/rikaitan/termbank.ts
+// https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan/termbank.ts
 // @ DetailedDefinition
 #[derive(Debug, Serialize, Clone)]
 #[serde(untagged)]
@@ -548,7 +548,7 @@ impl Serialize for StructuredContent {
 
 /// A tag. See [rikaitan-dict-builder].
 ///
-/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/master/src/types/rikaitan/tagbank.ts
+/// [rikaitan-dict-builder]: https://github.com/Ajatt-Tools/rikaitan-dict-builder/blob/fa896204cc81b9e8140ef86a9ce3e3a2dc9b4077/src/types/rikaitan/tagbank.ts
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct TagInfo {
     pub short_tag: String, // tagName

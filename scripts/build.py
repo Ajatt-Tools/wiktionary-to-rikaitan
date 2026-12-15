@@ -619,7 +619,7 @@ def check_rikaitan_langs(langs: list[Lang]) -> None:
     """
     import requests
 
-    url = "https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/master/ext/js/language/language-descriptors.js"
+    url = "https://raw.githubusercontent.com/Ajatt-Tools/rikaitan/main/ext/js/language/language-descriptors.js"
     response = requests.get(url)
     response.raise_for_status()
     js_text = response.text
