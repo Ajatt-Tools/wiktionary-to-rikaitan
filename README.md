@@ -23,3 +23,13 @@ $ wtr main de en
 A list of supported languages isos can be found [here](https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/language/).
 
 For more information, see the [documentation](https://Ajatt-Tools.github.io/wiktionary-to-rikaitan).
+
+For [publishing dictionaries](docs/release.md), install [uv](https://docs.astral.sh/uv/)
+and run `scripts/release.py --help` from the repository root.
+
+## Documentation
+
+Run `just docs-serve` to regenerate the download and language pages and preview the site locally.
+
+Pushing to `main` deploys the site automatically.
+Push the release metadata along with your changes.
