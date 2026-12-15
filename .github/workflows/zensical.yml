@@ -1,4 +1,4 @@
-name: ci
+name: Documentation
 on:
   push:
     branches:
@@ -35,6 +35,11 @@ jobs:
         shell: bash
         run: |
           test -s site/index.html
+          # The download picker fetches both catalogs relative to /download/.
+          test -s site/download/index.html
+          test -s site/javascripts/download.js
+          test -s site/release_metadata_rikaitan.json
+          test -s site/release_metadata_mdict.json
           test ! -e site/CNAME
 
       - name: Upload GitHub Pages artifact
