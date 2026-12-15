@@ -26,6 +26,10 @@ jobs:
       - name: Install Zensical
         run: pip install -r requirements.txt
 
+      # A remote build cannot see pages generated in the maintainer's checkout.
+      - name: Generate documentation
+        run: python3 scripts/generate_docs.py
+
       # Zensical recommends clean CI builds without a persistent build cache.
       - name: Build site
         run: zensical build --clean
