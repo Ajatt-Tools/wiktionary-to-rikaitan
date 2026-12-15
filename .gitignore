@@ -1,0 +1,16 @@
+/target
+/site
+
+# There should not be code/assets in data
+/data
+
+*.zip
+
+__pycache__/
+
+.env
+
+.DS_Store
+
+/*.md
+!/README.md

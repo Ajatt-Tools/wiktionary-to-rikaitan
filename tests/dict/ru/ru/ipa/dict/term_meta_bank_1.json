@@ -1,0 +1,35 @@
+[
+  [
+    "снег",
+    "ipa",
+    {
+      "reading": "снег",
+      "transcriptions": [
+        {
+          "ipa": "[sʲnʲek]",
+          "tags": [
+            "sg"
+          ]
+        },
+        {
+          "ipa": "[sʲnʲɪˈɡa]",
+          "tags": [
+            "pl"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "продолжать",
+    "ipa",
+    {
+      "reading": "продолжать",
+      "transcriptions": [
+        {
+          "ipa": "[prədɐɫˈʐatʲ]"
+        }
+      ]
+    }
+  ]
+]

@@ -1,0 +1,63 @@
+{
+  "ἀγρός": {
+    "ᾰ̓γρός": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "field, land, countryside": {
+              "tags": [
+                "Attic",
+                "Doric",
+                "Epic",
+                "Ionic",
+                "Koine",
+                "declension-2",
+                "masculine"
+              ],
+              "examples": [
+                {
+                  "text": "εἴ οἱ καὶ μάλα πολλὸν ἀπόπροθι πίονες ἀγροί[…]\neí hoi kaì mála pollòn apóprothi píones agroí[…]",
+                  "translation": "Even though his rich fields lie very far away […]",
+                  "ref": "c. 800 BCE – 600 BCE, Homer, Iliad 23.832"
+                }
+              ]
+            }
+          },
+          "etymology_text": "From Proto-Hellenic *agrós, from Proto-Indo-European *h₂éǵros. Cognates include Mycenaean Greek 𐀀𐀒𐀫 (a-ko-ro), Latin ager, Sanskrit अज्र (ájra) and Old English æcer (English acre). Compare νομός (nomós).",
+          "head_info_text": "ᾰ̓γρός • (ăgrós) m (genitive ᾰ̓γροῦ); second declension\n(Epic, Attic, Ionic, Doric, Koine)",
+          "wlink": "https://en.wiktionary.org/wiki/ἀγρός#Ancient_Greek",
+          "klink": "https://kaikki.org/dictionary/Ancient%20Greek/meaning/ἀ/ἀγ/ἀγρός.html"
+        }
+      ]
+    }
+  },
+  "Ἀθηναῖος": {
+    "": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "Athenian (of, from or relating to Athens)": {
+              "tags": [
+                "declension-1",
+                "declension-2",
+                "masculine"
+              ]
+            },
+            "an Athenian": {
+              "tags": [
+                "declension-1",
+                "declension-2",
+                "masculine",
+                "substantive"
+              ]
+            }
+          },
+          "etymology_text": "From Ἀθῆναι (Athênai, “Athens”) + -ιος (-ios, adjective suffix).",
+          "head_info_text": "Ἀθηναῖος • (Athēnaîos) m (feminine Ἀθηναίᾱ, neuter Ἀθηναῖον); first/second declension",
+          "wlink": "https://en.wiktionary.org/wiki/Ἀθηναῖος#Ancient_Greek",
+          "klink": "https://kaikki.org/dictionary/Ancient%20Greek/meaning/Ἀ/Ἀθ/Ἀθηναῖος.html"
+        }
+      ]
+    }
+  }
+}

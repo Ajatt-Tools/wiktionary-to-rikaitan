@@ -1,0 +1,213 @@
+[
+  [
+    "fama",
+    "ipa",
+    {
+      "reading": "fāma",
+      "transcriptions": [
+        {
+          "ipa": "[ˈfaː.ma]",
+          "tags": [
+            "Classical-Latin",
+            "⛪"
+          ]
+        },
+        {
+          "ipa": "[ˈfaː.maː]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "lego",
+    "ipa",
+    {
+      "reading": "legō",
+      "transcriptions": [
+        {
+          "ipa": "[ˈɫɛ.ɡoː]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈlɛː.ɡo]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "lilium",
+    "ipa",
+    {
+      "reading": "līlium",
+      "transcriptions": [
+        {
+          "ipa": "[ˈliː.li.ũː]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈliː.li.um]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "usque",
+    "ipa",
+    {
+      "reading": "usque",
+      "transcriptions": [
+        {
+          "ipa": "[ˈʊs.kʷɛ]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈus.kʷe]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "rectus",
+    "ipa",
+    {
+      "reading": "rēctus",
+      "transcriptions": [
+        {
+          "ipa": "[ˈreːk.tʊs]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈrɛk.tus]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "domus",
+    "ipa",
+    {
+      "reading": "domus",
+      "transcriptions": [
+        {
+          "ipa": "[ˈdɔ.mʊs]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈdɔː.mus]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "cogito",
+    "ipa",
+    {
+      "reading": "cōgitō",
+      "transcriptions": [
+        {
+          "ipa": "[ˈkoː.ɡɪ.toː]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈkɔː.d͡ʒi.to]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "in",
+    "ipa",
+    {
+      "reading": "in",
+      "transcriptions": [
+        {
+          "ipa": "[ˈɪn]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈin]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "lente",
+    "ipa",
+    {
+      "reading": "lentē",
+      "transcriptions": [
+        {
+          "ipa": "[ˈɫɛn.teː]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈlɛn.te]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "pulcher",
+    "ipa",
+    {
+      "reading": "pulcher",
+      "transcriptions": [
+        {
+          "ipa": "[ˈpʊɫ.kʰɛr]",
+          "tags": [
+            "Classical-Latin"
+          ]
+        },
+        {
+          "ipa": "[ˈpul.ker]",
+          "tags": [
+            "⛪"
+          ]
+        }
+      ]
+    }
+  ]
+]

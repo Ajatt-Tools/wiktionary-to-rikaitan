@@ -1,0 +1,27 @@
+[
+  [
+    "fast",
+    "ipa",
+    {
+      "reading": "fast",
+      "transcriptions": [
+        {
+          "ipa": "/fɑːst/",
+          "tags": [
+            "🇦🇺",
+            "🇳🇿",
+            "London",
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        },
+        {
+          "ipa": "/fæst/",
+          "tags": [
+            "🇺🇸",
+            "🇬🇧"
+          ]
+        }
+      ]
+    }
+  ]
+]

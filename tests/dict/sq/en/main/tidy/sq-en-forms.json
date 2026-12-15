@@ -1,0 +1,105 @@
+{
+  "akull": {
+    "akëll": {
+      "adverb": [
+        "extracted",
+        [
+          "alternative dialectal"
+        ]
+      ]
+    },
+    "hakull": {
+      "adverb": [
+        "extracted",
+        [
+          "alternative dialectal"
+        ]
+      ]
+    }
+  },
+  "iki": {
+    "ik": {
+      "verb": [
+        "inflection",
+        [
+          "second-person singular imperative"
+        ]
+      ]
+    }
+  },
+  "gjuhë": {
+    "gjuhëra": {
+      "noun": [
+        "extracted",
+        [
+          "plural dialectal"
+        ]
+      ]
+    },
+    "gjuhëna": {
+      "noun": [
+        "extracted",
+        [
+          "plural dialectal"
+        ]
+      ]
+    },
+    "gjuha": {
+      "noun": [
+        "extracted",
+        [
+          "nominative singular definite"
+        ]
+      ]
+    },
+    "gjuhët": {
+      "noun": [
+        "extracted",
+        [
+          "nominative/accusative plural definite"
+        ]
+      ]
+    },
+    "gjuhën": {
+      "noun": [
+        "extracted",
+        [
+          "accusative singular definite"
+        ]
+      ]
+    },
+    "gjuhe": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative singular indefinite"
+        ]
+      ]
+    },
+    "gjuhës": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative singular definite"
+        ]
+      ]
+    },
+    "gjuhëve": {
+      "noun": [
+        "extracted",
+        [
+          "dative plural indefinite",
+          "dative/ablative plural definite"
+        ]
+      ]
+    },
+    "gjuhësh": {
+      "noun": [
+        "extracted",
+        [
+          "ablative plural indefinite"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "buneolas": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "basic knowledge, elementary knowledge; having basic competence in something (e.g. a skill or a language)": {
+              "tags": [
+                "masculine"
+              ],
+              "examples": [
+                {
+                  "text": "Tá buneolas aici ar an nGaeilge.",
+                  "translation": "She has a basic understanding of Irish.",
+                  "bold_text_offsets": [
+                    [
+                      3,
+                      11
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      10,
+                      29
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "From bun- + eolas.",
+          "head_info_text": "buneolas m (genitive singular buneolais)",
+          "wlink": "https://en.wiktionary.org/wiki/buneolas#Irish",
+          "klink": "https://kaikki.org/dictionary/Irish/meaning/b/bu/buneolas.html"
+        }
+      ]
+    }
+  },
+  "crodh": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "cattle, wealth (in cattle)": {
+              "tags": [
+                "literary",
+                "masculine"
+              ]
+            },
+            "dowry": {
+              "tags": [
+                "masculine"
+              ]
+            }
+          },
+          "etymology_text": "From Old Irish crod (“cattle, herds, stock; goods, property, wealth”).",
+          "head_info_text": "crodh m (genitive singular croidh, nominative plural croidh)",
+          "wlink": "https://en.wiktionary.org/wiki/crodh#Irish",
+          "klink": "https://kaikki.org/dictionary/Irish/meaning/c/cr/crodh.html"
+        }
+      ]
+    }
+  }
+}

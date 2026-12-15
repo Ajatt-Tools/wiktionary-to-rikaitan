@@ -1,0 +1,107 @@
+[
+  [
+    "αζωικός",
+    "",
+    "adj",
+    "",
+    0,
+    [
+      "azoic"
+    ],
+    0,
+    ""
+  ],
+  [
+    "γορίλλας",
+    "",
+    "n",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "data": {
+                "content": "sense-label"
+              },
+              "content": "θηλαστικό ζώο"
+            },
+            {
+              "tag": "ul",
+              "data": {
+                "content": "glossary"
+              },
+              "content": [
+                {
+                  "tag": "li",
+                  "content": "gorilla"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "data": {
+                "content": "sense-label"
+              },
+              "content": "σωματοφύλακας"
+            },
+            {
+              "tag": "ul",
+              "data": {
+                "content": "glossary"
+              },
+              "content": [
+                {
+                  "tag": "li",
+                  "content": "bodyguard"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "αμελητέος",
+    "",
+    "adj",
+    "",
+    0,
+    [
+      "insignificant",
+      "negligible",
+      "inconsiderable"
+    ],
+    0,
+    ""
+  ],
+  [
+    "εκτρέπομαι",
+    "",
+    "v",
+    "v",
+    0,
+    [
+      "deviation",
+      "stray",
+      "digress"
+    ],
+    0,
+    ""
+  ]
+]

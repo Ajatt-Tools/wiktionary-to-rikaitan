@@ -1,0 +1,201 @@
+{
+  "田": {
+    "tián (tian²)": {
+      "character": [
+        {
+          "gloss_tree": {
+            "paddy field; wet field (Classifier: 坵 mn)": {
+              "tags": [
+                "Min"
+              ]
+            },
+            "farmland in general; field (Classifier: 坵 mn)": {
+              "tags": [
+                "Min"
+              ]
+            }
+          },
+          "etymology_text": "The Min native word for “paddy field; field”.\nEtymology unknown. Chinese scholars identify 塍 (OC *ɦljɯŋ, “raised path between fields”) as the etymological character (本字), although Norman proposes that this is related to 層 (OC *zɯːŋ, “layer”), reflecting the terraced fields commonly found in Fujian (Schuessler, 2007). Compare also 㽪 (“wet field”).",
+          "head_info_text": "(Min)",
+          "wlink": "https://en.wiktionary.org/wiki/田#Chinese",
+          "klink": "https://kaikki.org/dictionary/Chinese/meaning/田/田/田.html"
+        }
+      ]
+    }
+  },
+  "便宜": {
+    "piányi": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "cheap; inexpensive": {
+              "examples": [
+                {
+                  "text": "這是鎮上最便宜的商店。",
+                  "translation": "This is the cheapest store in town.",
+                  "bold_text_offsets": [
+                    [
+                      5,
+                      7
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      12,
+                      17
+                    ]
+                  ],
+                  "lang": "zh-Hant"
+                },
+                {
+                  "text": "这是镇上最便宜的商店。",
+                  "translation": "This is the cheapest store in town.",
+                  "bold_text_offsets": [
+                    [
+                      5,
+                      7
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      12,
+                      17
+                    ]
+                  ],
+                  "lang": "zh-Hans"
+                },
+                {
+                  "text": "用便宜的肉就做不出好湯。",
+                  "translation": "Cheap meat doesn't make good soup.",
+                  "bold_text_offsets": [
+                    [
+                      1,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ],
+                  "lang": "zh-Hant"
+                },
+                {
+                  "text": "用便宜的肉就做不出好汤。",
+                  "translation": "Cheap meat doesn't make good soup.",
+                  "bold_text_offsets": [
+                    [
+                      1,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ],
+                  "lang": "zh-Hans"
+                }
+              ]
+            }
+          },
+          "synonyms": [
+            {
+              "word": "低廉"
+            },
+            {
+              "word": "低賤"
+            },
+            {
+              "word": "賤"
+            }
+          ],
+          "antonyms": [
+            {
+              "word": "昂貴"
+            },
+            {
+              "word": "昂贵"
+            },
+            {
+              "word": "高昂"
+            }
+          ],
+          "wlink": "https://en.wiktionary.org/wiki/便宜#Chinese",
+          "klink": "https://kaikki.org/dictionary/Chinese/meaning/便/便宜/便宜.html"
+        }
+      ]
+    }
+  },
+  "醬": {
+    "jiàng (jiang⁴)": {
+      "character": [
+        {
+          "gloss_tree": {
+            "-chan": {
+              "tags": [
+                "Internet"
+              ],
+              "topics": [
+                "ACG",
+                "video-games"
+              ],
+              "examples": [
+                {
+                  "text": "初音醬",
+                  "translation": "Hatsune Miku-chan",
+                  "bold_text_offsets": [
+                    [
+                      2,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      12,
+                      17
+                    ]
+                  ],
+                  "lang": "zh-Hant"
+                },
+                {
+                  "text": "初音酱",
+                  "translation": "Hatsune Miku-chan",
+                  "bold_text_offsets": [
+                    [
+                      2,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      12,
+                      17
+                    ]
+                  ],
+                  "lang": "zh-Hans"
+                }
+              ]
+            }
+          },
+          "coordinate_terms": [
+            {
+              "word": "桑"
+            },
+            {
+              "word": "炭"
+            },
+            {
+              "word": "君"
+            }
+          ],
+          "etymology_text": "Borrowed from Japanese ちゃん (-chan).",
+          "wlink": "https://en.wiktionary.org/wiki/醬#Chinese",
+          "klink": "https://kaikki.org/dictionary/Chinese/meaning/醬/醬/醬.html"
+        }
+      ]
+    }
+  }
+}

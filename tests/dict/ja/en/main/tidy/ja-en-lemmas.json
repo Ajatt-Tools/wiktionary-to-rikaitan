@@ -1,0 +1,553 @@
+{
+  "楽しい": {
+    "たのしい": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "pleasant, delightful, fun, enjoyable": {
+              "tags": [
+                "-i"
+              ]
+            }
+          },
+          "synonyms": [
+            {
+              "word": "面白い"
+            }
+          ],
+          "antonyms": [
+            {
+              "word": "苦しい"
+            },
+            {
+              "word": "つまらない"
+            }
+          ],
+          "etymology_text": "⟨tano₁siki₁⟩ → */tanʷosikʲi/ → /tanoshii/\nFrom Old Japanese. First attested in the Kojiki of 712 CE. No Ryukyuan cognates exist; as a result, further derivation unknown. Theories include:\n* A compound of 手 (ta, “hand”, combining form) + 伸す (nosu, “to extend”)\n*: This is problematic, as nosu has first been attested starting from the early 900s, with no A/B distinction (see Jōdai Tokushu Kanazukai for details).\n* From 田神 (tano, literally “rice paddy god”)\n*: No reading of 神 (*no, “god”) exists.\n* A borrowing from an unknown language\n*: No words resemble *tanV meaning \"fun\" or \"to enjoy\".",
+          "head_info_text": "楽(たの)しい • (tanoshii) -i (adverbial 楽(たの)しく (tanoshiku))",
+          "wlink": "https://en.wiktionary.org/wiki/楽しい#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/楽/楽し/楽しい.html"
+        }
+      ]
+    }
+  },
+  "好き": {
+    "すき": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "liked, likable": {
+              "tags": [
+                "-na"
+              ],
+              "examples": [
+                {
+                  "text": "好きな食べ物は？ アイスクリームです。",
+                  "translation": "What's your favorite food? - It's ice cream.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      2
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      12,
+                      20
+                    ]
+                  ]
+                },
+                {
+                  "text": "君が好きだからこそこれほど頑張っているんだよ。",
+                  "translation": "It's precisely because I like you [because of my fondness for you] that I'm working this hard.",
+                  "bold_text_offsets": [
+                    [
+                      2,
+                      4
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      49,
+                      57
+                    ]
+                  ]
+                },
+                {
+                  "text": "好きです。",
+                  "translation": "“I like you.” → idiomatically used to express: “I love you.”",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      2
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "The 連(れん)用(よう)形(けい) (ren'yōkei, “stem or continuative form”) of the verb 好(す)く (suku, “to like, to be fond of, to enjoy, to feel love for”).\nFirst cited to the late 900s in the 宇津保物語 (Utsubo Monogatari).",
+          "head_info_text": "好(す)き • (suki) -na (adnominal 好(す)きな (suki na), adverbial 好(す)きに (suki ni))",
+          "wlink": "https://en.wiktionary.org/wiki/好き#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/好/好き/好き.html"
+        }
+      ]
+    }
+  },
+  "狸": {
+    "たぬき": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "a raccoon dog, Nyctereutes procyonoides": {
+              "examples": [
+                {
+                  "text": "狸 兼名苑云狸［音𨤲和名太奴木］摶鳥為粮者也",
+                  "translation": "Raccoon dog: According to Jian Ming Yuan (兼名苑), raccoon dogs [read as 𨤲 (ri), native Japanese 太奴木 (tanuki)] always prey on birds.",
+                  "ref": "938, Minamoto no Shitagō, Wamyō Ruijushō:",
+                  "bold_text_offsets": [
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      94,
+                      97
+                    ],
+                    [
+                      99,
+                      105
+                    ]
+                  ]
+                },
+                {
+                  "text": "アライグマなら尻尾にシマがある。どう見でもタヌキだ。",
+                  "translation": "If you're a raccoon, you'd have stripes on your tail. No matter how you look at it, you're a raccoon dog.",
+                  "bold_text_offsets": [
+                    [
+                      21,
+                      24
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      93,
+                      104
+                    ]
+                  ]
+                }
+              ]
+            },
+            "a person who pretends to be good but in fact is cunning (compare English sly fox)": {
+              "tags": [
+                "figuratively"
+              ],
+              "examples": [
+                {
+                  "text": "やいやい、其処な狸め",
+                  "translation": "Hey there, you sly dog!",
+                  "ref": "1717, Kokusen'ya gonichi gassen (jōruri), volume 3"
+                }
+              ]
+            },
+            "short for 狸饂飩 (tanuki-udon) and 狸蕎麦 (tanuki-soba): styles of various noodle dishes": {
+              "tags": [
+                "abbreviation",
+                "alt-of"
+              ]
+            },
+            "short for 狸寝入り (tanuki neiri): pretending to be asleep": {
+              "tags": [
+                "abbreviation",
+                "alt-of",
+                "rare"
+              ],
+              "examples": [
+                {
+                  "text": "狸を決め込む ― tanuki o kimekomu ― pretend to be a raccoon dog → feign sleep"
+                }
+              ]
+            },
+            "short for 狸汁 (tanuki-jiru): a soup made from tanuki meat mixed with daikon, burdock root, etc.": {
+              "tags": [
+                "abbreviation",
+                "alt-of",
+                "obsolete",
+                "rare"
+              ]
+            }
+          },
+          "etymology_text": "According to one theory, derived from 手貫 (tanuki, “arm glove, gauntlet”), which raccoon dog hide was sometimes used for.",
+          "head_info_text": "狸(たぬき) • (tanuki)",
+          "wlink": "https://en.wiktionary.org/wiki/狸#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/狸/狸/狸.html"
+        }
+      ]
+    }
+  },
+  "走る": {
+    "はしる": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to run (move fast on foot)": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "マラソン選手が走り出した。",
+                  "translation": "Marathon athlete(s) started running.",
+                  "bold_text_offsets": [
+                    [
+                      7,
+                      9
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      28,
+                      31
+                    ]
+                  ]
+                },
+                {
+                  "text": "彼はこの道をよく走る。",
+                  "translation": "He often runs down this street.",
+                  "bold_text_offsets": [
+                    [
+                      8,
+                      10
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      9,
+                      13
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to move forward; (of a machine) to operate, function; (of objects) to move at a high speed (of a vehicle)": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "車が走る",
+                  "translation": "a car moves"
+                }
+              ]
+            },
+            "to flow vigorously (of liquid)": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "石の上を水が走る。",
+                  "translation": "The water runs over the stones.",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      8
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      10,
+                      14
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to move smoothly; to slide": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "刀が鞘から走る。",
+                  "translation": "The sword slides out of its sheath.",
+                  "bold_text_offsets": [
+                    [
+                      5,
+                      7
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      10,
+                      16
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to run away, escape": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ]
+            },
+            "to rush, hurry around": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ]
+            },
+            "to give over oneself to; to commit oneself to (usually something bad)": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "彼は敵に走った。",
+                  "translation": "He defected to the enemy.",
+                  "bold_text_offsets": [
+                    [
+                      4,
+                      7
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      3,
+                      11
+                    ]
+                  ]
+                },
+                {
+                  "text": "立場を忘れて感情に走ってはいけない。",
+                  "translation": "Don't forget your stance and give in to emotions.",
+                  "bold_text_offsets": [
+                    [
+                      9,
+                      12
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      29,
+                      36
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to spread out, scatter, splatter, spout": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ]
+            },
+            "to lead or extend in a certain direction": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "山脈が南北に走る。",
+                  "translation": "The mountain range runs north–south.",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      8
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      19,
+                      23
+                    ]
+                  ]
+                },
+                {
+                  "text": "社会に亀裂が走る",
+                  "translation": "a crack (division) spreads in society",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      8
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      19,
+                      26
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to appear briefly; to flash": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "稲妻が走る",
+                  "translation": "lightning flashes by",
+                  "bold_text_offsets": [
+                    [
+                      3,
+                      5
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      10,
+                      20
+                    ]
+                  ]
+                },
+                {
+                  "text": "背中に痛みが走った。",
+                  "translation": "I felt a brief pain in my back.",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      9
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to feel palpitations; to have a sense of unease": {
+              "tags": [
+                "godan",
+                "intransitive"
+              ]
+            },
+            "to crack": {
+              "tags": [
+                "euphemistic",
+                "godan",
+                "intransitive"
+              ]
+            }
+          },
+          "head_info_text": "走(はし)る • (hashiru) intransitive godan (stem 走(はし)り (hashiri), past 走(はし)った (hashitta))",
+          "wlink": "https://en.wiktionary.org/wiki/走る#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/走/走る/走る.html"
+        }
+      ]
+    }
+  },
+  "五色": {
+    "ごしき": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "five colors (usu. red (赤), blue (青), yellow (黄), white (白) and black (黒))": {},
+            "synonym of 瓜 (uri, “melon, gourd”)": {}
+          },
+          "head_info_text": "五(ご)色(しき) • (goshiki) ^(←ごしき (gosiki)?)\n五(ご)色(しょく) • (goshoku) ^(←ごしよく (gosyoku)?)",
+          "wlink": "https://en.wiktionary.org/wiki/五色#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/五/五色/五色.html"
+        }
+      ]
+    }
+  },
+  "お腹が空いた": {
+    "おなかがすいた": {
+      "phrase": [
+        {
+          "gloss_tree": {
+            "[I am / someone is] hungry": {}
+          },
+          "etymology_text": "The perfective form of お腹が空く (onaka ga suku, “to become hungry”, literally “one's stomach becomes empty”).",
+          "head_info_text": "お腹(なか)が空(す)いた • (onaka ga suita)",
+          "wlink": "https://en.wiktionary.org/wiki/お腹が空いた#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/お/お腹/お腹が空いた.html"
+        }
+      ]
+    }
+  },
+  "きょう": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "today": {
+              "examples": [
+                {
+                  "text": "梓弓をして春雨けふ降りぬあすさへ降らば若菜つみてん",
+                  "translation": "Today fell spring rain, recalling catalpa bows that one bends to string. If it but falls tomorrow, we will be picking young greens.",
+                  "bold_text_offsets": [
+                    [
+                      7,
+                      9
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ]
+                },
+                {
+                  "text": "今日がスーパーの特売日じゃねーか",
+                  "translation": "Isn't today the supermarket’s special sale day?!",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      2
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      6,
+                      11
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "⟨ke₁ pu⟩ → */kʲepu/ → /keɸu/ → */kewu/ → /keu/ → /kjoː/\nFrom Old Japanese けふ (ke₁pu), from Proto-Japonic *kepu.\nOriginally a compound of 此 (ke, apophonic form of ko, \"this\") + 日 (fu, apophonic form of hi, “day”). The final /eu/ → /joː/ sound shift is a separate but regular phonological change.",
+          "head_info_text": "きょう • (kyō) ^(←けふ (kefu)?)",
+          "wlink": "https://en.wiktionary.org/wiki/きょう#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/き/きょ/きょう.html"
+        }
+      ]
+    }
+  },
+  "用立てる": {
+    "ようだてる": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "use": {
+              "tags": [
+                "ichidan",
+                "transitive"
+              ]
+            },
+            "lend money": {
+              "tags": [
+                "ichidan",
+                "transitive"
+              ]
+            }
+          },
+          "head_info_text": "用(よう)立(だ)てる • (yōdateru) transitive ichidan (stem 用(よう)立(だ)て (yōdate), past 用(よう)立(だ)てた (yōdateta))",
+          "wlink": "https://en.wiktionary.org/wiki/用立てる#Japanese",
+          "klink": "https://kaikki.org/dictionary/Japanese/meaning/用/用立/用立てる.html"
+        }
+      ]
+    }
+  }
+}

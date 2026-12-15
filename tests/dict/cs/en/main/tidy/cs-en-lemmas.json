@@ -1,0 +1,292 @@
+{
+  "zpráva": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "message": {
+              "tags": [
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "textová zpráva",
+                  "translation": "text message",
+                  "bold_text_offsets": [
+                    [
+                      8,
+                      14
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      5,
+                      12
+                    ]
+                  ]
+                },
+                {
+                  "text": "Chcete nechat zprávu?",
+                  "translation": "Would you like to leave a message?",
+                  "bold_text_offsets": [
+                    [
+                      14,
+                      20
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      26,
+                      33
+                    ]
+                  ]
+                }
+              ]
+            },
+            "report": {
+              "tags": [
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "lékařská zpráva",
+                  "translation": "medical report",
+                  "bold_text_offsets": [
+                    [
+                      9,
+                      15
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      8,
+                      14
+                    ]
+                  ]
+                },
+                {
+                  "text": "podat zprávu",
+                  "translation": "to file a report",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      12
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      10,
+                      16
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nProto-Slavic *jьz-\nOld Czech z-\nCzech z-\nCzech pravit\nCzech zpravitdeverb.\nCzech zpráva\nDeverbal from zpravit.",
+          "head_info_text": "zpráva f (diminutive zprávička)",
+          "wlink": "https://en.wiktionary.org/wiki/zpráva#Czech",
+          "klink": "https://kaikki.org/dictionary/Czech/meaning/z/zp/zpráva.html"
+        }
+      ]
+    }
+  },
+  "pro": {
+    "": {
+      "preposition": [
+        {
+          "gloss_tree": {
+            "for": {
+              "examples": [
+                {
+                  "text": "Zabili ho pro peníze.",
+                  "translation": "They killed him for his money.",
+                  "bold_text_offsets": [
+                    [
+                      10,
+                      13
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      16,
+                      19
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nProto-Slavic *pro\nOld Czech pro\nCzech pro\nInherited from Old Czech pro, from Proto-Slavic *pro.",
+          "wlink": "https://en.wiktionary.org/wiki/pro#Czech",
+          "klink": "https://kaikki.org/dictionary/Czech/meaning/p/pr/pro.html"
+        }
+      ]
+    }
+  },
+  "přít": {
+    "": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to dispute": {
+              "tags": [
+                "imperfective",
+                "reflexive"
+              ]
+            }
+          },
+          "etymology_text": "Inherited from Old Czech přieti, from Proto-Slavic *pьrěti.",
+          "wlink": "https://en.wiktionary.org/wiki/přít#Czech",
+          "klink": "https://kaikki.org/dictionary/Czech/meaning/p/př/přít.html"
+        }
+      ]
+    }
+  },
+  "být": {
+    "": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to be": {
+              "tags": [
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "Ten kabát je vlhký",
+                  "translation": "The coat is wet.",
+                  "bold_text_offsets": [
+                    [
+                      10,
+                      12
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      9,
+                      11
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to be (to exist)": {
+              "tags": [
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "bylo nebylo",
+                  "translation": "once upon a time."
+                }
+              ]
+            },
+            "used to form past tense forms of verbs with past participles": {
+              "tags": [
+                "auxiliary",
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "Jel jsem do Prahy.",
+                  "translation": "I went to Prague.",
+                  "bold_text_offsets": [
+                    [
+                      4,
+                      8
+                    ]
+                  ]
+                }
+              ]
+            },
+            "used to form future tense forms of verbs with infinitives": {
+              "tags": [
+                "auxiliary",
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "Budu ti pomáhat.",
+                  "translation": "I will be helping you.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ]
+                }
+              ]
+            },
+            "used to form conditional mood forms of verbs with past participles": {
+              "tags": [
+                "auxiliary",
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "Já bych to neudělal.",
+                  "translation": "I would not do it.",
+                  "bold_text_offsets": [
+                    [
+                      3,
+                      7
+                    ]
+                  ]
+                }
+              ]
+            },
+            "used to form passive voice forms of verbs with passive participles": {
+              "tags": [
+                "auxiliary",
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "Jsem překvapen.",
+                  "translation": "I am surprised.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ]
+                }
+              ]
+            },
+            "used to form conditional forms of verbs with past and passive participles": {
+              "tags": [
+                "auxiliary",
+                "imperfective"
+              ],
+              "examples": [
+                {
+                  "text": "Byl by tam šel, kdyby ho byli pozvali.",
+                  "translation": "He would have gone there if they had invited him.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      25,
+                      29
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "antonyms": [
+            {
+              "word": "nebýt"
+            }
+          ],
+          "etymology_text": "Etymology tree\nProto-Indo-European *bʰuH-\nProto-Indo-European *-t\nProto-Indo-European *bʰúHt\nProto-Indo-European *h₁es-\nProto-Indo-European *h₁ésti\nProto-Balto-Slavic *bū́ˀtei\nProto-Slavic *byti\nOld Czech býti\nCzech být\nInherited from Old Czech býti, from Proto-Slavic *byti.",
+          "wlink": "https://en.wiktionary.org/wiki/být#Czech",
+          "klink": "https://kaikki.org/dictionary/Czech/meaning/b/bý/být.html"
+        }
+      ]
+    }
+  }
+}

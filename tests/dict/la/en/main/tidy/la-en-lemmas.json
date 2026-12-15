@@ -1,0 +1,803 @@
+{
+  "fama": {
+    "fāma": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "fame": {
+              "tags": [
+                "declension-1",
+                "feminine"
+              ]
+            },
+            "rumour, talk, opinion, report": {
+              "tags": [
+                "declension-1",
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "hascine propter rēs maledicās fāmās ferunt.",
+                  "translation": "Is it on account of these things that they spread slanderous reports?",
+                  "ref": "c. 195 BCE, Plautus, Trinummus 1.2.149"
+                },
+                {
+                  "text": "“Oenōtrī coluēre virī; nunc fāma minōrēs",
+                  "translation": "“Oenotrian men tilled [the land]; now rumor [has it that their] descendants call the nation ‘Italy’ after the name of its leader, [Italus].”",
+                  "ref": "29 BCE – 19 BCE, Vergilius, Aeneis 1.532–533"
+                }
+              ]
+            },
+            "reputation": {
+              "tags": [
+                "declension-1",
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "Dīmīcantī dē fāmā dēesse.",
+                  "translation": "To abandon one whose reputation is attacked.",
+                  "bold_text_offsets": [
+                    [
+                      13,
+                      17
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      21,
+                      31
+                    ]
+                  ]
+                },
+                {
+                  "text": "Fāma tamen clāra est; et adhūc sine crīmine vīxī.",
+                  "translation": "My good name is nevertheless unstained; and so far I have lived without blame.",
+                  "ref": "43 BCE – c. 17 CE, Ovidius, Heroides 17.17 (translation Benham's Book of Quotations 1948)"
+                },
+                {
+                  "text": "Multī fāmam, conscientiam paucī verentur.",
+                  "translation": "Many fear their reputation, few their conscience.",
+                  "ref": "61 CE – c. 112 CE, Plinius Minor, Epistulae 3.20.9"
+                }
+              ]
+            }
+          },
+          "etymology_text": "From Proto-Italic *fāmā, from Proto-Indo-European *bʰéh₂meh₂, from *bʰeh₂- (“to speak”). Cognate to Ancient Greek φήμη (phḗmē, “talk”).",
+          "head_info_text": "fāma f (genitive fāmae); first declension",
+          "wlink": "https://en.wiktionary.org/wiki/fama#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/f/fa/fama.html"
+        }
+      ]
+    }
+  },
+  "lego": {
+    "legō": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to collect, gather, bring together, catch": {
+              "tags": [
+                "conjugation-3"
+              ],
+              "examples": [
+                {
+                  "text": "“[...] Date volnera lymphīs / abluam, et, extrēmus sī quis super hālitus errat, / ōre legam.” [...]",
+                  "translation": "“Grant that I may wash her wounds with water, and, if any last breath wanders over her, I will gather it with my lips.”",
+                  "ref": "29 BCE – 19 BCE, Vergilius, Aeneis 4.683-685"
+                }
+              ]
+            },
+            "to choose, select": {
+              "tags": [
+                "conjugation-3"
+              ]
+            },
+            "to appoint": {
+              "tags": [
+                "conjugation-3"
+              ],
+              "examples": [
+                {
+                  "text": "[…] dum ne quem militem legeret ex eo numero quibus senatus missionem reditumque in patriam negasset ante belli finem.",
+                  "translation": "[…] provided he did not choose any soldier from those to whom the Senate had refused discharge and a return home before the end of the war",
+                  "ref": "27 BCE – 25 BCE, Titus Livius, Ab urbe condita 26.1"
+                }
+              ]
+            },
+            "to take out, pick out, extract, remove": {
+              "tags": [
+                "conjugation-3"
+              ]
+            },
+            "to take to one's self unjustly, carry off, steal, purloin, plunder, abstract": {
+              "tags": [
+                "conjugation-3"
+              ]
+            },
+            "to read": {
+              "tags": [
+                "conjugation-3"
+              ],
+              "examples": [
+                {
+                  "text": "Librōs lege.",
+                  "translation": "Read books.",
+                  "bold_text_offsets": [
+                    [
+                      7,
+                      11
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ]
+                },
+                {
+                  "text": "Lēgistīne hunc librum?",
+                  "translation": "Have you read this book?",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      7
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      9,
+                      13
+                    ]
+                  ]
+                },
+                {
+                  "text": "Graecum est; nōn legitur.",
+                  "translation": "It's Greek; it cannot be read.",
+                  "bold_text_offsets": [
+                    [
+                      17,
+                      24
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      25,
+                      29
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to teach, profess": {
+              "tags": [
+                "Medieval-Latin",
+                "conjugation-3"
+              ]
+            },
+            "to be bound, fettered, detained": {
+              "tags": [
+                "conjugation-3"
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nProto-Indo-European *leǵ-\nProto-Indo-European *-eti\nProto-Indo-European *léǵeti\nProto-Italic *legō\nLatin legō\nFrom Proto-Italic *legō, from Proto-Indo-European *léǵeti, from the root *leǵ- (“to gather”). Cognates include Ancient Greek λέγω (légō, “to speak, to choose, to mean”) and Albanian mbledh. May be related to lēx.\nFor etymology 1 sense 6 (“to read”), compare typologically Russian разбира́ть (razbirátʹ), разбира́ться (razbirátʹsja) (< брать (bratʹ)), разбо́рчивый (razbórčivyj) (по́черк (póčerk)).",
+          "head_info_text": "legō (present infinitive legere, perfect active lēgī, supine lēctum); third conjugation",
+          "wlink": "https://en.wiktionary.org/wiki/lego#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/l/le/lego.html"
+        }
+      ]
+    }
+  },
+  "lilium": {
+    "līlium": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "a lily": {
+              "tags": [
+                "declension-2",
+                "neuter"
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nsubstrateder.\nAncient Greek λείριον (leírion)bor.\nLatin līlium\nBorrowed from Ancient Greek λείριον (leírion). See there for more.",
+          "head_info_text": "līlium n (genitive līliī or līlī); second declension",
+          "wlink": "https://en.wiktionary.org/wiki/lilium#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/l/li/lilium.html"
+        }
+      ]
+    }
+  },
+  "usque": {
+    "": {
+      "adverb": [
+        {
+          "gloss_tree": {
+            "constantly, continuously": {
+              "tags": [
+                "not-comparable"
+              ]
+            },
+            "as far as, up to, right until, all the way": {
+              "tags": [
+                "not-comparable"
+              ],
+              "examples": [
+                {
+                  "text": "Eōsdem facile addūcam, ut tē haec quae vastāre iam prīdem studēs relinquentem, usque ad portās prōsequantur.",
+                  "translation": "I shall easily persuade the same [men], that as you are leaving these [things] which you have long been eager to destroy, they may escort [you] all the way to the [city] gates.",
+                  "ref": "63 BCE, Cicero, In Catilinam orationes 1.21"
+                },
+                {
+                  "text": "ab ōvō usque ad māla",
+                  "translation": "from the beginning to the end\n(literally, “from the egg to the apples”)",
+                  "ref": "c. 35 BCE, Horatius, Sermones 1.3.6–7"
+                },
+                {
+                  "text": ", Latin Vulgate translation of Psalm 71:8; Canadian national motto\nĀ marī usque ad mare.",
+                  "translation": "From sea unto sea."
+                }
+              ]
+            }
+          },
+          "etymology_text": "From Proto-Italic *ū̆skʷe, from Proto-Indo-European *úds-kʷe, from *úd-s (“out, outward”, genitive) + *-kʷe (“and”). Cognate with Sanskrit उच्चा (uccā́), Younger Avestan 𐬎𐬯𐬗𐬀 (usca, “up, out”), Russian вы- (vy-, “out from”), Proto-Germanic *ūt, English out.",
+          "head_info_text": "usque (not comparable)",
+          "wlink": "https://en.wiktionary.org/wiki/usque#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/u/us/usque.html"
+        }
+      ]
+    }
+  },
+  "rectus": {
+    "rēctus": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "led straight along, drawn in a straight line, straight, upright.": {
+              "tags": [
+                "declension-1",
+                "declension-2",
+                "participle"
+              ],
+              "examples": [
+                {
+                  "text": "Quae rectis lineis suos ordines servant",
+                  "translation": "Which preserve their order in straight lines",
+                  "ref": "c. 52 BCE, Julius Caesar, Commentarii de bello Gallico VII.23"
+                }
+              ]
+            },
+            "right, correct, proper, appropriate, befitting.": {
+              "tags": [
+                "declension-1",
+                "declension-2",
+                "participle",
+                "usually"
+              ]
+            },
+            "morally right, correct, lawful, just, virtuous, noble, good, proper, honest.": {
+              "tags": [
+                "declension-1",
+                "declension-2",
+                "participle"
+              ],
+              "examples": [
+                {
+                  "text": "Via stultī rēcta in oculīs eius; quī autem sapiēns est audit cōnsilia.",
+                  "translation": "The way of a fool is right in his own eyes: but he that is wise hearkeneth unto counsels. (Douay-Rheims trans., Challoner rev.: 1752 CE)",
+                  "ref": "c. 347 CE – 420 CE, Hieronymus, Vulgate Proverbs.12.15"
+                }
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nProto-Indo-European *h₃reǵ-\nProto-Indo-European *-tós\nProto-Indo-European *h₃reǵtós\nProto-Italic *rektos\nLatin rēctus\nPerfect passive participle of regō (“to keep or lead straight, to guide”). Inherited from Proto-Italic *rektos, corresponding to Proto-Indo-European *h₃reǵtós (“having moved in a straight line”), from Proto-Indo-European *h₃reǵ- (“to straighten, direct”). The vowel is long because of Lachmann's law.",
+          "head_info_text": "rēctus (feminine rēcta, neuter rēctum, comparative rēctior, superlative rēctissimus, adverb rēctē); first/second-declension participle",
+          "wlink": "https://en.wiktionary.org/wiki/rectus#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/r/re/rectus.html"
+        }
+      ]
+    }
+  },
+  "domus": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "house, home (the building where a person lives)": {
+              "tags": [
+                "declension-2",
+                "declension-4",
+                "irregular",
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "Deō domuīque",
+                  "translation": "For God and for home (motto of Methodist Ladies' College, Melbourne)",
+                  "bold_text_offsets": [
+                    [
+                      4,
+                      9
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      16,
+                      20
+                    ]
+                  ]
+                },
+                {
+                  "text": "Stet fortūna domūs",
+                  "translation": "Let the good fortune of the house stand (motto of Harrow School, England)",
+                  "bold_text_offsets": [
+                    [
+                      13,
+                      18
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      28,
+                      33
+                    ]
+                  ]
+                },
+                {
+                  "text": "nox erat et tōta lūmina nūlla domō",
+                  "translation": "It was night, and [there were] no lights in the whole house.",
+                  "ref": "8 CE, Ovidius, Fasti 2.792"
+                }
+              ],
+              "children": {
+                "a townhouse": {
+                  "tags": [
+                    "declension-2",
+                    "declension-4",
+                    "irregular",
+                    "feminine"
+                  ]
+                }
+              }
+            },
+            "any dwelling-place or abode (of people or animals)": {
+              "tags": [
+                "declension-2",
+                "declension-4",
+                "irregular",
+                "feminine"
+              ]
+            },
+            "the place of one's birth or residence, native country, town": {
+              "tags": [
+                "declension-2",
+                "declension-4",
+                "irregular",
+                "feminine"
+              ]
+            },
+            "household, family (the dependants of the head of a house)": {
+              "tags": [
+                "declension-2",
+                "declension-4",
+                "irregular",
+                "feminine"
+              ],
+              "children": {
+                "a group of disciples, school; an intellectual movement": {
+                  "tags": [
+                    "declension-2",
+                    "declension-4",
+                    "irregular",
+                    "feminine"
+                  ]
+                },
+                "house, dynasty": {
+                  "tags": [
+                    "declension-2",
+                    "declension-4",
+                    "irregular",
+                    "feminine"
+                  ],
+                  "topics": [
+                    "government",
+                    "monarchy",
+                    "politics"
+                  ]
+                }
+              }
+            },
+            "one's own possessions or resources": {
+              "tags": [
+                "declension-2",
+                "declension-4",
+                "idiomatic",
+                "irregular",
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "domum trahere",
+                  "translation": "to drag into one's pocket",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      8,
+                      25
+                    ]
+                  ]
+                },
+                {
+                  "text": "Domī versūra fit.",
+                  "translation": "One is one's own creditor. (proverb)",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      7,
+                      16
+                    ]
+                  ]
+                },
+                {
+                  "text": "domō afferre",
+                  "translation": "to conceive on one's own",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      12,
+                      24
+                    ]
+                  ]
+                }
+              ]
+            },
+            "peace": {
+              "tags": [
+                "declension-2",
+                "declension-4",
+                "idiomatic",
+                "irregular",
+                "feminine"
+              ],
+              "examples": [
+                {
+                  "text": "bellī domīque; bellō domīque; vel bellī vel domī; domī bellōque; domī mīlitiaeque",
+                  "translation": "in war and peace",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      10
+                    ],
+                    [
+                      21,
+                      25
+                    ],
+                    [
+                      44,
+                      48
+                    ],
+                    [
+                      50,
+                      54
+                    ],
+                    [
+                      65,
+                      69
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      11,
+                      16
+                    ]
+                  ]
+                },
+                {
+                  "text": "ut non quietior populus domi esset quam militiae",
+                  "translation": "so that the people should not become lazier in the time of peace than that of war",
+                  "ref": "27 BCE – 25 BCE, Titus Livius, Ab urbe condita 1.38"
+                }
+              ]
+            }
+          },
+          "etymology_text": "From Proto-Italic *domos, from Proto-Indo-European *dṓm (“house, home”), from root *dem- (“to build”). Cognates include Ancient Greek δόμος (dómos), Albanian dhomë (“a chamber, a room”), Avestan 𐬛𐬀𐬨- (dam-) Sanskrit दम (dáma), Proto-Slavic *domъ and further to English timber. At least indirectly cognate to Latin dominus.\nThe feminine gender is probably due to the original root noun; attempts to transfer it to the 4th declension are due to 2nd declension feminines being unusual outside of tree names. Some manuscripts of Plautus show forms in dem-; De Vaan (2008) doubts their authenticity.",
+          "head_info_text": "domus f (genitive domūs or domī); irregular, variously declined, fourth declension, second declension",
+          "wlink": "https://en.wiktionary.org/wiki/domus#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/d/do/domus.html"
+        }
+      ]
+    }
+  },
+  "cogito": {
+    "cōgitō": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to think": {
+              "tags": [
+                "conjugation-1"
+              ],
+              "examples": [
+                {
+                  "text": "Nihil agis, nihil moliris, nihil cogitas quod non ego non modo audiam sed etiam videam planeque sentiam.",
+                  "translation": "You do nothing, you plan nothing, you think of nothing which I not only do not hear, but which I do not see and know every particular of.",
+                  "ref": "63 BCE, Cicero, Catiline Orations:",
+                  "bold_text_offsets": [
+                    [
+                      33,
+                      40
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      38,
+                      43
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to ponder, meditate, reflect, consider (i.e. think of, about, over)": {
+              "tags": [
+                "conjugation-1"
+              ]
+            },
+            "to intend, design, purpose, plan, devise (i.e. have in mind)": {
+              "tags": [
+                "conjugation-1"
+              ]
+            }
+          },
+          "synonyms": [
+            {
+              "word": "arbitror"
+            },
+            {
+              "word": "sentio"
+            },
+            {
+              "word": "puto"
+            }
+          ],
+          "etymology_text": "Etymology tree\nProto-Indo-European *ḱe?\nProto-Indo-European *ḱóm\nProto-Italic *kom\nProto-Italic *kom-\nLatin con-\nProto-Indo-European *h₂eǵ-\nProto-Indo-European *-eti\nProto-Indo-European *h₂éǵeti\nProto-Italic *agō\nLatin agō\nProto-Indo-European *-tós\nProto-Italic *-tos\nLatin -tus\nProto-Indo-European *-h₂\nProto-Indo-European *-éh₂\nProto-Indo-European *-yéti\nProto-Indo-European *-eh₂yéti\nProto-Indo-European *-h₂tiinflu.\nProto-Italic *-ājō\nProto-Italic *-āō\nLatin -ō\nLatin -tō\nLatin -itō\nLatin agitō\nLatin cōgitō\nFrom con- + agitō.",
+          "head_info_text": "cōgitō (present infinitive cōgitāre, perfect active cōgitāvī, supine cōgitātum); first conjugation",
+          "wlink": "https://en.wiktionary.org/wiki/cogito#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/c/co/cogito.html"
+        }
+      ]
+    }
+  },
+  "in": {
+    "": {
+      "preposition": [
+        {
+          "gloss_tree": {
+            "in, at, on, upon, from (space)": {
+              "tags": [
+                "with-ablative"
+              ],
+              "examples": [
+                {
+                  "text": "omne adeo genvs in terris hominvmqve ferarvmqve et genvs æqvorevm pecvdes pictæqve volvcres in fvrias ignemqve rvvnt",
+                  "translation": "So far does every species on earth of man and beast, whether the aquatic species, livestock, or painted-winged, collapse into the frenzies and the fire",
+                  "ref": "c. 37 BCE – 30 BCE, Vergilius, Georgicon III"
+                },
+                {
+                  "text": "venenum in auro bibitur",
+                  "translation": "Poison is drunk from a gold cup",
+                  "ref": "Seneca"
+                }
+              ]
+            },
+            "under, within, in": {
+              "tags": [
+                "with-ablative"
+              ],
+              "examples": [
+                {
+                  "text": "lentus in umbrā",
+                  "translation": "sluggish under the shade",
+                  "ref": "c. 41 BCE – 39 BCE, Vergilius, Eclogae 1.4"
+                }
+              ]
+            },
+            "during, within, while in (time)": {
+              "tags": [
+                "with-ablative"
+              ]
+            },
+            "about, respecting, concerning (of reference)": {
+              "tags": [
+                "with-ablative"
+              ]
+            },
+            "among": {
+              "tags": [
+                "with-ablative"
+              ],
+              "examples": [
+                {
+                  "text": "Et Verbum caro factum est, et habitavit in nobis :",
+                  "translation": "And the Word was made flesh, and dwelt among us,",
+                  "ref": "Vulgate, Gospel of St. John 1:14"
+                },
+                {
+                  "text": "Et ingressus angelus ad eam dixit : Ave gratia plena : Dominus tecum : benedicta tu in mulieribus.",
+                  "translation": "And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.",
+                  "ref": "Vulgate, Gospel of St. Luke 1:28"
+                }
+              ]
+            },
+            "into, to": {
+              "tags": [
+                "with-accusative"
+              ],
+              "examples": [
+                {
+                  "text": "De introductione religionis Christianæ in Islandiam.",
+                  "translation": "On the introduction of Christianity to Iceland.",
+                  "ref": "1774, Finnur Jónsson, Historia Ecclesiastica Islandiæ 1"
+                }
+              ]
+            },
+            "toward, towards, against, at": {
+              "tags": [
+                "with-accusative"
+              ],
+              "examples": [
+                {
+                  "text": "Gallī in Rōmānōs incurrunt.",
+                  "translation": "The Gauls are rushing against the Romans.",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      8
+                    ],
+                    [
+                      17,
+                      19
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      22,
+                      29
+                    ]
+                  ]
+                },
+                {
+                  "text": "Scelera in se fratris",
+                  "translation": "The brother’s crimes against himself",
+                  "ref": "27 BCE – 25 BCE, Titus Livius, Ab urbe condita I.6"
+                },
+                {
+                  "text": "in adversum Romani subiere",
+                  "translation": "The Romans marched against their enemy",
+                  "ref": "27 BCE – 25 BCE, Titus Livius, Ab urbe condita I.12"
+                }
+              ]
+            },
+            "until, for": {
+              "tags": [
+                "with-accusative"
+              ]
+            },
+            "about": {
+              "tags": [
+                "with-accusative"
+              ]
+            },
+            "according to": {
+              "tags": [
+                "with-accusative"
+              ],
+              "examples": [
+                {
+                  "text": "generatimque distributi in civitates",
+                  "translation": "and being distributed in tribes according to their respective nations",
+                  "ref": "c. 52 BCE, Julius Caesar, Commentarii de bello Gallico VII.19"
+                }
+              ]
+            }
+          },
+          "antonyms": [
+            {
+              "word": "ex"
+            }
+          ],
+          "etymology_text": "From earlier en, from Proto-Italic *en, from Proto-Indo-European *h₁én (“in”). Cognates include English in, Ancient Greek ἐν (en).\nThe ablative is from the locative, and the accusative is from the directional.",
+          "head_info_text": "in (+ ablative)\nin (+ accusative)",
+          "wlink": "https://en.wiktionary.org/wiki/in#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/i/in/in.html"
+        }
+      ]
+    }
+  },
+  "lente": {
+    "lentē": {
+      "adverb": [
+        {
+          "gloss_tree": {
+            "slowly": {
+              "examples": [
+                {
+                  "text": "Marcus ad arborem lentē ambulat.",
+                  "translation": "Marcus walks slowly to the tree.",
+                  "bold_text_offsets": [
+                    [
+                      18,
+                      23
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      13,
+                      19
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nProto-Indo-European *lent-\nProto-Indo-European *-os\nProto-Italic *lentos\nLatin lentus\nProto-Italic *-ēd\nOld Latin -ēd\nLatin -ē\nLatin lentē\nFrom lentus (“slow”) + -ē.",
+          "head_info_text": "lentē (comparative lentius, superlative lentissimē)",
+          "wlink": "https://en.wiktionary.org/wiki/lente#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/l/le/lente.html"
+        }
+      ]
+    }
+  },
+  "pulcher": {
+    "": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "beautiful, fair, pretty": {
+              "tags": [
+                "adjective",
+                "declension-1",
+                "declension-2"
+              ],
+              "examples": [
+                {
+                  "text": "Heic est sepulcrum hau pulcrum pulcrai feminae",
+                  "translation": "Here is the ugly tomb of a beautiful woman\n(literally, “Here is the tomb of no beauty for a beautiful woman”)",
+                  "ref": "c. 135-120 BCE, CIL 6.15346"
+                }
+              ]
+            },
+            "noble, honorable, excellent": {
+              "tags": [
+                "adjective",
+                "declension-1",
+                "declension-2",
+                "figuratively"
+              ]
+            }
+          },
+          "etymology_text": "Uncertain. The earlier form polcer is traditionally derived from Proto-Italic *porkros, from Proto-Indo-European *pr̥ḱ-ró-s or Proto-Indo-European *perḱ-ro-, from the root *perḱ- (“motley, variegated”), with dissimilation of the first *-r- into *-l-. De Vaan has questioned this change, thinking that the second *r should have disappeared instead, and thus leaves this term without an etymology. Connection with poliō (“to polish, smooth”) or polleō (“to be strong”) is to be excluded.\nThe aspiration is often considered secondary when the word would have been made to derive from Ancient Greek πολύχροος (polúkhroos, “multicolor”) by folk etymology, while an Etruscan borrowing is usually discarded.",
+          "head_info_text": "pulcher (feminine pulchra, neuter pulchrum, comparative pulchrior, superlative pulcherrimus, adverb pulchrē); first/second-declension adjective (nominative masculine singular in -er)",
+          "wlink": "https://en.wiktionary.org/wiki/pulcher#Latin",
+          "klink": "https://kaikki.org/dictionary/Latin/meaning/p/pu/pulcher.html"
+        }
+      ]
+    }
+  }
+}

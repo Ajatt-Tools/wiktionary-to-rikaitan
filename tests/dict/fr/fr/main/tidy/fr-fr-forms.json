@@ -1,0 +1,274 @@
+{
+  "avatar": {
+    "avatars": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    }
+  },
+  "encyclopédier": {
+    "encyclopédie": {
+      "verb": [
+        "inflection",
+        [
+          "redirected from encyclopédie"
+        ]
+      ]
+    }
+  },
+  "arriver": {
+    "arrive": {
+      "verb": [
+        "inflection",
+        [
+          "redirected from arrive"
+        ]
+      ]
+    }
+  },
+  "manger": {
+    "avoir mangé": {
+      "verb": [
+        "extracted",
+        [
+          "past infinitive"
+        ]
+      ]
+    },
+    "mangeant": {
+      "verb": [
+        "extracted",
+        [
+          "present participle"
+        ]
+      ]
+    },
+    "mangé": {
+      "verb": [
+        "extracted",
+        [
+          "past participle"
+        ]
+      ]
+    },
+    "mange": {
+      "verb": [
+        "extracted",
+        [
+          "present imperative/indicative"
+        ]
+      ]
+    },
+    "manges": {
+      "verb": [
+        "extracted",
+        [
+          "present indicative"
+        ]
+      ]
+    },
+    "mangeons": {
+      "verb": [
+        "extracted",
+        [
+          "present imperative/indicative"
+        ]
+      ]
+    },
+    "mangez": {
+      "verb": [
+        "extracted",
+        [
+          "present imperative/indicative"
+        ]
+      ]
+    },
+    "mangent": {
+      "verb": [
+        "extracted",
+        [
+          "present indicative"
+        ]
+      ]
+    },
+    "mangeais": {
+      "verb": [
+        "extracted",
+        [
+          "imperfect indicative"
+        ]
+      ]
+    },
+    "mangeait": {
+      "verb": [
+        "extracted",
+        [
+          "imperfect indicative"
+        ]
+      ]
+    },
+    "mangions": {
+      "verb": [
+        "extracted",
+        [
+          "imperfect indicative"
+        ]
+      ]
+    },
+    "mangiez": {
+      "verb": [
+        "extracted",
+        [
+          "imperfect indicative"
+        ]
+      ]
+    },
+    "mangeaient": {
+      "verb": [
+        "extracted",
+        [
+          "imperfect indicative"
+        ]
+      ]
+    },
+    "mangeai": {
+      "verb": [
+        "extracted",
+        [
+          "past indicative"
+        ]
+      ]
+    },
+    "mangeas": {
+      "verb": [
+        "extracted",
+        [
+          "past indicative"
+        ]
+      ]
+    },
+    "mangea": {
+      "verb": [
+        "extracted",
+        [
+          "past indicative"
+        ]
+      ]
+    },
+    "mangeâmes": {
+      "verb": [
+        "extracted",
+        [
+          "past indicative"
+        ]
+      ]
+    },
+    "mangeâtes": {
+      "verb": [
+        "extracted",
+        [
+          "past indicative"
+        ]
+      ]
+    },
+    "mangèrent": {
+      "verb": [
+        "extracted",
+        [
+          "past indicative"
+        ]
+      ]
+    },
+    "mangerai": {
+      "verb": [
+        "extracted",
+        [
+          "future indicative"
+        ]
+      ]
+    },
+    "mangeras": {
+      "verb": [
+        "extracted",
+        [
+          "future indicative"
+        ]
+      ]
+    },
+    "mangera": {
+      "verb": [
+        "extracted",
+        [
+          "future indicative"
+        ]
+      ]
+    },
+    "mangerons": {
+      "verb": [
+        "extracted",
+        [
+          "future indicative"
+        ]
+      ]
+    },
+    "mangerez": {
+      "verb": [
+        "extracted",
+        [
+          "future indicative"
+        ]
+      ]
+    },
+    "mangeront": {
+      "verb": [
+        "extracted",
+        [
+          "future indicative"
+        ]
+      ]
+    },
+    "mangerais": {
+      "verb": [
+        "extracted",
+        [
+          "present conditional"
+        ]
+      ]
+    },
+    "mangerait": {
+      "verb": [
+        "extracted",
+        [
+          "present conditional"
+        ]
+      ]
+    },
+    "mangerions": {
+      "verb": [
+        "extracted",
+        [
+          "present conditional"
+        ]
+      ]
+    },
+    "mangeriez": {
+      "verb": [
+        "extracted",
+        [
+          "present conditional"
+        ]
+      ]
+    },
+    "mangeraient": {
+      "verb": [
+        "extracted",
+        [
+          "present conditional"
+        ]
+      ]
+    }
+  }
+}

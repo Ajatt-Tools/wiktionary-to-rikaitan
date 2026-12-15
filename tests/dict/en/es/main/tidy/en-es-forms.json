@@ -1,0 +1,20 @@
+{
+  "fast": {
+    "faster": {
+      "adjective": [
+        "extracted",
+        [
+          "comparative"
+        ]
+      ]
+    },
+    "fastest": {
+      "adjective": [
+        "extracted",
+        [
+          "superlative"
+        ]
+      ]
+    }
+  }
+}

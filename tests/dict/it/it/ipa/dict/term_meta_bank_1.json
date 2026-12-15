@@ -1,0 +1,38 @@
+[
+  [
+    "fissa",
+    "ipa",
+    {
+      "reading": "fissa",
+      "transcriptions": [
+        {
+          "ipa": "/ˈfissa/"
+        }
+      ]
+    }
+  ],
+  [
+    "cura",
+    "ipa",
+    {
+      "reading": "cura",
+      "transcriptions": [
+        {
+          "ipa": "/ˈkura/"
+        }
+      ]
+    }
+  ],
+  [
+    "mangiare",
+    "ipa",
+    {
+      "reading": "mangiare",
+      "transcriptions": [
+        {
+          "ipa": "/manˈdʒare/"
+        }
+      ]
+    }
+  ]
+]

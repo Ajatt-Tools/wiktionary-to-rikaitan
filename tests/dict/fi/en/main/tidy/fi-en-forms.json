@@ -1,0 +1,417 @@
+{
+  "iso": {
+    "isompi": {
+      "adjective": [
+        "extracted",
+        [
+          "comparative"
+        ]
+      ]
+    },
+    "isoin": {
+      "adjective": [
+        "extracted",
+        [
+          "plural instructive",
+          "superlative"
+        ]
+      ]
+    },
+    "isot": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive accusative plural",
+          "nominative accusative plural"
+        ]
+      ]
+    },
+    "ison": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive accusative singular"
+        ]
+      ]
+    },
+    "isojen": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "isoa": {
+      "adjective": [
+        "extracted",
+        [
+          "partitive singular"
+        ]
+      ]
+    },
+    "isoja": {
+      "adjective": [
+        "extracted",
+        [
+          "partitive plural"
+        ]
+      ]
+    },
+    "isossa": {
+      "adjective": [
+        "extracted",
+        [
+          "singular inessive"
+        ]
+      ]
+    },
+    "isoissa": {
+      "adjective": [
+        "extracted",
+        [
+          "plural inessive"
+        ]
+      ]
+    },
+    "isosta": {
+      "adjective": [
+        "extracted",
+        [
+          "singular elative"
+        ]
+      ]
+    },
+    "isoista": {
+      "adjective": [
+        "extracted",
+        [
+          "plural elative"
+        ]
+      ]
+    },
+    "isoon": {
+      "adjective": [
+        "extracted",
+        [
+          "singular illative"
+        ]
+      ]
+    },
+    "isoihin": {
+      "adjective": [
+        "extracted",
+        [
+          "plural illative"
+        ]
+      ]
+    },
+    "isolla": {
+      "adjective": [
+        "extracted",
+        [
+          "singular adessive"
+        ]
+      ]
+    },
+    "isoilla": {
+      "adjective": [
+        "extracted",
+        [
+          "plural adessive"
+        ]
+      ]
+    },
+    "isolta": {
+      "adjective": [
+        "extracted",
+        [
+          "ablative singular"
+        ]
+      ]
+    },
+    "isoilta": {
+      "adjective": [
+        "extracted",
+        [
+          "ablative plural"
+        ]
+      ]
+    },
+    "isolle": {
+      "adjective": [
+        "extracted",
+        [
+          "singular allative"
+        ]
+      ]
+    },
+    "isoille": {
+      "adjective": [
+        "extracted",
+        [
+          "plural allative"
+        ]
+      ]
+    },
+    "isona": {
+      "adjective": [
+        "extracted",
+        [
+          "singular essive"
+        ]
+      ]
+    },
+    "isoina": {
+      "adjective": [
+        "extracted",
+        [
+          "plural essive"
+        ]
+      ]
+    },
+    "isoksi": {
+      "adjective": [
+        "extracted",
+        [
+          "singular translative"
+        ]
+      ]
+    },
+    "isoiksi": {
+      "adjective": [
+        "extracted",
+        [
+          "plural translative"
+        ]
+      ]
+    },
+    "isotta": {
+      "adjective": [
+        "extracted",
+        [
+          "singular abessive"
+        ]
+      ]
+    },
+    "isoitta": {
+      "adjective": [
+        "extracted",
+        [
+          "plural abessive"
+        ]
+      ]
+    },
+    "isoine": {
+      "adjective": [
+        "extracted",
+        [
+          "plural comitative"
+        ]
+      ]
+    }
+  },
+  "pää": {
+    "päät": {
+      "noun": [
+        "extracted",
+        [
+          "genitive accusative plural",
+          "nominative accusative plural"
+        ]
+      ]
+    },
+    "pään": {
+      "noun": [
+        "extracted",
+        [
+          "genitive accusative singular"
+        ]
+      ]
+    },
+    "päiden": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "päitten": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "päätä": {
+      "noun": [
+        "extracted",
+        [
+          "partitive singular"
+        ]
+      ]
+    },
+    "päitä": {
+      "noun": [
+        "extracted",
+        [
+          "partitive plural"
+        ]
+      ]
+    },
+    "päässä": {
+      "noun": [
+        "extracted",
+        [
+          "singular inessive"
+        ]
+      ]
+    },
+    "päissä": {
+      "noun": [
+        "extracted",
+        [
+          "plural inessive"
+        ]
+      ]
+    },
+    "päästä": {
+      "noun": [
+        "extracted",
+        [
+          "singular elative"
+        ]
+      ]
+    },
+    "päistä": {
+      "noun": [
+        "extracted",
+        [
+          "plural elative"
+        ]
+      ]
+    },
+    "päähän": {
+      "noun": [
+        "extracted",
+        [
+          "singular illative"
+        ]
+      ]
+    },
+    "päihin": {
+      "noun": [
+        "extracted",
+        [
+          "plural illative"
+        ]
+      ]
+    },
+    "päällä": {
+      "noun": [
+        "extracted",
+        [
+          "singular adessive"
+        ]
+      ]
+    },
+    "päillä": {
+      "noun": [
+        "extracted",
+        [
+          "plural adessive"
+        ]
+      ]
+    },
+    "päältä": {
+      "noun": [
+        "extracted",
+        [
+          "ablative singular"
+        ]
+      ]
+    },
+    "päiltä": {
+      "noun": [
+        "extracted",
+        [
+          "ablative plural"
+        ]
+      ]
+    },
+    "päälle": {
+      "noun": [
+        "extracted",
+        [
+          "singular allative"
+        ]
+      ]
+    },
+    "päille": {
+      "noun": [
+        "extracted",
+        [
+          "plural allative"
+        ]
+      ]
+    },
+    "päänä": {
+      "noun": [
+        "extracted",
+        [
+          "singular essive"
+        ]
+      ]
+    },
+    "päinä": {
+      "noun": [
+        "extracted",
+        [
+          "plural essive"
+        ]
+      ]
+    },
+    "pääksi": {
+      "noun": [
+        "extracted",
+        [
+          "singular translative"
+        ]
+      ]
+    },
+    "päiksi": {
+      "noun": [
+        "extracted",
+        [
+          "plural translative"
+        ]
+      ]
+    },
+    "päättä": {
+      "noun": [
+        "extracted",
+        [
+          "singular abessive"
+        ]
+      ]
+    },
+    "päittä": {
+      "noun": [
+        "extracted",
+        [
+          "plural abessive"
+        ]
+      ]
+    },
+    "päin": {
+      "noun": [
+        "extracted",
+        [
+          "plural instructive"
+        ]
+      ]
+    }
+  }
+}

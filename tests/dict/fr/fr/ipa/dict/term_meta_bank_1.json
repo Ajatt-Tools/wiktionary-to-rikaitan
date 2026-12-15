@@ -1,0 +1,56 @@
+[
+  [
+    "avatar",
+    "ipa",
+    {
+      "reading": "avatar",
+      "transcriptions": [
+        {
+          "ipa": "[a.va.taʁ]"
+        }
+      ]
+    }
+  ],
+  [
+    "encyclopédie",
+    "ipa",
+    {
+      "reading": "encyclopédie",
+      "transcriptions": [
+        {
+          "ipa": "[ɑ̃.si.klɔ.pe.di]"
+        },
+        {
+          "ipa": "[yn ɑ̃.si.klɔ.pe.di]"
+        }
+      ]
+    }
+  ],
+  [
+    "arrive",
+    "ipa",
+    {
+      "reading": "arrive",
+      "transcriptions": [
+        {
+          "ipa": "/a.ʁiv/"
+        }
+      ]
+    }
+  ],
+  [
+    "manger",
+    "ipa",
+    {
+      "reading": "manger",
+      "transcriptions": [
+        {
+          "ipa": "[mɑ̃.ʒe]"
+        },
+        {
+          "ipa": "/mã.ʒe/"
+        }
+      ]
+    }
+  ]
+]

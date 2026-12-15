@@ -1,0 +1,338 @@
+{
+  "pflegen": {
+    "pflegt": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperative",
+          "second-person plural present indicative",
+          "third-person singular present indicative"
+        ]
+      ]
+    },
+    "pflegte": {
+      "verb": [
+        "extracted",
+        [
+          "first/third-person singular indicative preterite",
+          "formal first/third-person singular subjunctive rare subjunctive-ii",
+          "past"
+        ]
+      ]
+    },
+    "gepflegt": {
+      "verb": [
+        "extracted",
+        [
+          "past participle"
+        ]
+      ]
+    },
+    "pflog": {
+      "verb": [
+        "extracted",
+        [
+          "first/third-person singular indicative preterite",
+          "past"
+        ]
+      ]
+    },
+    "gepflogen": {
+      "verb": [
+        "extracted",
+        [
+          "past participle"
+        ]
+      ]
+    },
+    "pflöge": {
+      "verb": [
+        "extracted",
+        [
+          "formal first/third-person singular subjunctive rare subjunctive-ii",
+          "past subjunctive"
+        ]
+      ]
+    },
+    "pflegend": {
+      "verb": [
+        "extracted",
+        [
+          "present participle"
+        ]
+      ]
+    },
+    "pflege": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present indicative",
+          "first/third-person singular subjunctive subjunctive-i",
+          "second-person singular imperative"
+        ]
+      ]
+    },
+    "pflegst": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present indicative"
+        ]
+      ]
+    },
+    "pflegest": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular subjunctive subjunctive-i"
+        ]
+      ]
+    },
+    "pfleget": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural subjunctive subjunctive-i"
+        ]
+      ]
+    },
+    "pflegten": {
+      "verb": [
+        "extracted",
+        [
+          "first/third-person plural indicative preterite",
+          "formal first/third-person plural subjunctive rare subjunctive-ii"
+        ]
+      ]
+    },
+    "pflegtest": {
+      "verb": [
+        "extracted",
+        [
+          "formal second-person singular subjunctive rare subjunctive-ii",
+          "second-person singular indicative preterite"
+        ]
+      ]
+    },
+    "pflegtet": {
+      "verb": [
+        "extracted",
+        [
+          "formal second-person plural subjunctive rare subjunctive-ii",
+          "second-person plural indicative preterite"
+        ]
+      ]
+    },
+    "pfleg": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperative"
+        ]
+      ]
+    },
+    "pflogen": {
+      "verb": [
+        "extracted",
+        [
+          "first/third-person plural indicative preterite"
+        ]
+      ]
+    },
+    "pflögen": {
+      "verb": [
+        "extracted",
+        [
+          "formal first/third-person plural subjunctive rare subjunctive-ii"
+        ]
+      ]
+    },
+    "pflogst": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular indicative preterite"
+        ]
+      ]
+    },
+    "pflogt": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural indicative preterite"
+        ]
+      ]
+    },
+    "pflögest": {
+      "verb": [
+        "extracted",
+        [
+          "formal second-person singular subjunctive rare subjunctive-ii"
+        ]
+      ]
+    },
+    "pflögst": {
+      "verb": [
+        "extracted",
+        [
+          "formal second-person singular subjunctive rare subjunctive-ii"
+        ]
+      ]
+    },
+    "pflöget": {
+      "verb": [
+        "extracted",
+        [
+          "formal second-person plural subjunctive rare subjunctive-ii"
+        ]
+      ]
+    },
+    "pflögt": {
+      "verb": [
+        "extracted",
+        [
+          "formal second-person plural subjunctive rare subjunctive-ii"
+        ]
+      ]
+    }
+  },
+  "Fuchs": {
+    "Fuchses": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "Füchse": {
+      "noun": [
+        "extracted",
+        [
+          "nominative/genitive/accusative plural definite"
+        ]
+      ]
+    },
+    "Füchslein": {
+      "noun": [
+        "extracted",
+        [
+          "neuter diminutive"
+        ]
+      ]
+    },
+    "Füchschen": {
+      "noun": [
+        "extracted",
+        [
+          "neuter diminutive"
+        ]
+      ]
+    },
+    "Füchsin": {
+      "noun": [
+        "extracted",
+        [
+          "feminine"
+        ]
+      ]
+    },
+    "Fuchse": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular"
+        ]
+      ]
+    },
+    "Füchsen": {
+      "noun": [
+        "extracted",
+        [
+          "dative plural definite"
+        ]
+      ]
+    }
+  },
+  "Herz": {
+    "Ruhrpöttisch": {
+      "noun": [
+        "extracted",
+        [
+          "also"
+        ]
+      ]
+    },
+    "Herzen": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular",
+          "nominative/genitive/dative/accusative plural definite"
+        ]
+      ]
+    },
+    "Herzens": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "Herzes": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular rare"
+        ]
+      ]
+    }
+  },
+  "Fahrer": {
+    "Fahrers": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "Fahrerin": {
+      "noun": [
+        "extracted",
+        [
+          "feminine"
+        ]
+      ]
+    },
+    "Fahrern": {
+      "noun": [
+        "extracted",
+        [
+          "dative plural definite"
+        ]
+      ]
+    }
+  },
+  "von": {
+    "v.": {
+      "preposition": [
+        "extracted",
+        [
+          "alternative abbreviation"
+        ]
+      ]
+    }
+  },
+  "Base": {
+    "Basen": {
+      "noun": [
+        "extracted",
+        [
+          "nominative/genitive/dative/accusative plural definite"
+        ]
+      ]
+    }
+  }
+}

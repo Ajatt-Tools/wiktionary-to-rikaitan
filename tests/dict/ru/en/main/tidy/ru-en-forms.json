@@ -1,0 +1,446 @@
+{
+  "снег": {
+    "сне́га": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "снега́": {
+      "noun": [
+        "extracted",
+        [
+          "nominative/accusative plural irregular"
+        ]
+      ]
+    },
+    "снего́в": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "сне́жный": {
+      "noun": [
+        "extracted",
+        [
+          "adjective relational"
+        ]
+      ]
+    },
+    "снегово́й": {
+      "noun": [
+        "extracted",
+        [
+          "adjective relational"
+        ]
+      ]
+    },
+    "снежо́к": {
+      "noun": [
+        "extracted",
+        [
+          "diminutive",
+          "singulative"
+        ]
+      ]
+    },
+    "снежи́ще": {
+      "noun": [
+        "extracted",
+        [
+          "augmentative"
+        ]
+      ]
+    },
+    "снежи́нка": {
+      "noun": [
+        "extracted",
+        [
+          "singulative"
+        ]
+      ]
+    },
+    "сне́гу": {
+      "noun": [
+        "extracted",
+        [
+          "dative/partitive singular"
+        ]
+      ]
+    },
+    "снега́м": {
+      "noun": [
+        "extracted",
+        [
+          "dative plural"
+        ]
+      ]
+    },
+    "сне́г": {
+      "noun": [
+        "extracted",
+        [
+          "accusative singular"
+        ]
+      ]
+    },
+    "сне́гом": {
+      "noun": [
+        "extracted",
+        [
+          "instrumental singular"
+        ]
+      ]
+    },
+    "снега́ми": {
+      "noun": [
+        "extracted",
+        [
+          "instrumental plural"
+        ]
+      ]
+    },
+    "сне́ге": {
+      "noun": [
+        "extracted",
+        [
+          "prepositional singular"
+        ]
+      ]
+    },
+    "снега́х": {
+      "noun": [
+        "extracted",
+        [
+          "prepositional plural"
+        ]
+      ]
+    },
+    "снегу́": {
+      "noun": [
+        "extracted",
+        [
+          "locative singular"
+        ]
+      ]
+    },
+    "снѣгъ": {
+      "noun": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
+  },
+  "возни́кнуть": {
+    "возни́к": {
+      "verb": [
+        "inflection",
+        [
+          "singular masculine past perfective indicative short"
+        ]
+      ]
+    }
+  },
+  "простыня́": {
+    "простынёй": {
+      "noun": [
+        "inflection",
+        [
+          "instrumental singular"
+        ]
+      ]
+    }
+  },
+  "побелеть": {
+    "беле́ть": {
+      "verb": [
+        "extracted",
+        [
+          "imperfective"
+        ]
+      ]
+    },
+    "побеле́ть": {
+      "verb": [
+        "extracted",
+        [
+          "perfective infinitive"
+        ]
+      ]
+    },
+    "побеле́вший": {
+      "verb": [
+        "extracted",
+        [
+          "past active participle"
+        ]
+      ]
+    },
+    "побеле́в": {
+      "verb": [
+        "extracted",
+        [
+          "past participle adverbial"
+        ]
+      ]
+    },
+    "побеле́вши": {
+      "verb": [
+        "extracted",
+        [
+          "past participle adverbial"
+        ]
+      ]
+    },
+    "побеле́ю": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future"
+        ]
+      ]
+    },
+    "побеле́ешь": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future"
+        ]
+      ]
+    },
+    "побеле́ет": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future"
+        ]
+      ]
+    },
+    "побеле́ем": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future"
+        ]
+      ]
+    },
+    "побеле́ете": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future"
+        ]
+      ]
+    },
+    "побеле́ют": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future"
+        ]
+      ]
+    },
+    "побеле́й": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperative"
+        ]
+      ]
+    },
+    "побеле́йте": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperative"
+        ]
+      ]
+    },
+    "побеле́л": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine past"
+        ]
+      ]
+    },
+    "побеле́ли": {
+      "verb": [
+        "extracted",
+        [
+          "plural masculine/feminine/neuter past"
+        ]
+      ]
+    },
+    "побеле́ла": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine past"
+        ]
+      ]
+    },
+    "побеле́ло": {
+      "verb": [
+        "extracted",
+        [
+          "singular neuter past"
+        ]
+      ]
+    }
+  },
+  "зимний": {
+    "зи́мне": {
+      "adjective": [
+        "extracted",
+        [
+          "adverb",
+          "neuter short-form"
+        ]
+      ]
+    },
+    "по-зи́мнему": {
+      "adjective": [
+        "extracted",
+        [
+          "adverb"
+        ]
+      ]
+    },
+    "зи́мний": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative masculine inanimate",
+          "nominative masculine"
+        ]
+      ]
+    },
+    "зи́мнее": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative neuter"
+        ]
+      ]
+    },
+    "зи́мняя": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative feminine"
+        ]
+      ]
+    },
+    "зи́мние": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative plural inanimate",
+          "nominative plural"
+        ]
+      ]
+    },
+    "зи́мнего": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative masculine animate",
+          "genitive masculine neuter"
+        ]
+      ]
+    },
+    "зи́мней": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive/dative feminine",
+          "instrumental feminine",
+          "prepositional feminine"
+        ]
+      ]
+    },
+    "зи́мних": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative plural animate",
+          "genitive plural",
+          "prepositional plural"
+        ]
+      ]
+    },
+    "зи́мнему": {
+      "adjective": [
+        "extracted",
+        [
+          "dative masculine neuter"
+        ]
+      ]
+    },
+    "зи́мним": {
+      "adjective": [
+        "extracted",
+        [
+          "dative plural",
+          "instrumental masculine neuter"
+        ]
+      ]
+    },
+    "зи́мнюю": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative feminine"
+        ]
+      ]
+    },
+    "зи́мнею": {
+      "adjective": [
+        "extracted",
+        [
+          "instrumental feminine"
+        ]
+      ]
+    },
+    "зи́мними": {
+      "adjective": [
+        "extracted",
+        [
+          "instrumental plural"
+        ]
+      ]
+    },
+    "зи́мнем": {
+      "adjective": [
+        "extracted",
+        [
+          "prepositional masculine neuter"
+        ]
+      ]
+    },
+    "зи́мня": {
+      "adjective": [
+        "extracted",
+        [
+          "feminine short-form"
+        ]
+      ]
+    },
+    "зи́мни": {
+      "adjective": [
+        "extracted",
+        [
+          "plural short-form"
+        ]
+      ]
+    }
+  }
+}

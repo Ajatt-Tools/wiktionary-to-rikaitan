@@ -1,0 +1,198 @@
+[
+  [
+    "bring",
+    "ipa",
+    {
+      "reading": "bring",
+      "transcriptions": [
+        {
+          "ipa": "/ˈbɹɪŋ/"
+        },
+        {
+          "ipa": "/ˈbɹɪŋɡ/",
+          "tags": [
+            "Midlands",
+            "Northern-England",
+            "without the ng-coalescence"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "wain",
+    "ipa",
+    {
+      "reading": "wain",
+      "transcriptions": [
+        {
+          "ipa": "/weɪn/",
+          "tags": [
+            "General-American",
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "falcon",
+    "ipa",
+    {
+      "reading": "falcon",
+      "transcriptions": [
+        {
+          "ipa": "/ˈfɔː(l)kən/",
+          "tags": [
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        },
+        {
+          "ipa": "/ˈfɒlkən/",
+          "tags": [
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        },
+        {
+          "ipa": "/ˈfælkən/",
+          "tags": [
+            "Atlantic-Canada",
+            "🇺🇸",
+            "🇦🇺"
+          ]
+        },
+        {
+          "ipa": "/ˈfɑlkən/",
+          "tags": [
+            "Atlantic-Canada",
+            "🇺🇸"
+          ]
+        },
+        {
+          "ipa": "/ˈfoːlkən/",
+          "tags": [
+            "🇦🇺",
+            "🇳🇿"
+          ]
+        },
+        {
+          "ipa": "/ˈfɛlkən/",
+          "tags": [
+            "🇳🇿"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "participate",
+    "ipa",
+    {
+      "reading": "participate",
+      "transcriptions": [
+        {
+          "ipa": "/pɑːˈtɪs.ɪ.peɪt/",
+          "tags": [
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        },
+        {
+          "ipa": "/pɑɹˈtɪs.əˌpeɪt/",
+          "tags": [
+            "🇨🇦",
+            "General-American"
+          ]
+        },
+        {
+          "ipa": "/pɐːˈtɪs.ə.pæɪt/",
+          "tags": [
+            "🇦🇺"
+          ]
+        },
+        {
+          "ipa": "/pɐːˈtəs.ə.pæɪt/",
+          "tags": [
+            "🇳🇿"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "expansive",
+    "ipa",
+    {
+      "reading": "expansive",
+      "transcriptions": [
+        {
+          "ipa": "/ɪkˈspænsɪv/"
+        },
+        {
+          "ipa": "/ɪkˈspansɪv/",
+          "tags": [
+            "British",
+            "Southern",
+            "Standard"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "peninsular",
+    "ipa",
+    {
+      "reading": "peninsular",
+      "transcriptions": [
+        {
+          "ipa": "/pəˈnɪn.sjə.lə(ɹ)/",
+          "tags": [
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        },
+        {
+          "ipa": "/ˈpɛn.ɪn.sjʊ.lə(ɹ)/",
+          "tags": [
+            "🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+          ]
+        },
+        {
+          "ipa": "/pəˈnɪn.sə.ləɹ/",
+          "tags": [
+            "General-American"
+          ]
+        },
+        {
+          "ipa": "/pəˈnɪn.ʃə.lə(ɹ)/",
+          "tags": [
+            "Australia, yod-coalescence"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "magical",
+    "ipa",
+    {
+      "reading": "magical",
+      "transcriptions": [
+        {
+          "ipa": "/ˈmæd͡ʒ.ɪ.kəl/"
+        }
+      ]
+    }
+  ],
+  [
+    "bass",
+    "ipa",
+    {
+      "reading": "bass",
+      "transcriptions": [
+        {
+          "ipa": "/beɪs/"
+        }
+      ]
+    }
+  ]
+]

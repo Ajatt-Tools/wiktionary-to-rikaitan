@@ -1,0 +1,585 @@
+{
+  "立命": {
+    "りつめい": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    },
+    "りゅうめい": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    },
+    "りゅうみょう": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "全然": {
+    "ぜんぜん": {
+      "adverb": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "命令": {
+    "めいれい": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "日本国": {
+    "にっぽんこく": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    },
+    "にほんこく": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "弁当": {
+    "べんとう": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "婉曲": {
+    "えんきょく": {
+      "adj_noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "うえかえる": {
+    "うえかえ": {
+      "verb": [
+        "extracted",
+        [
+          "ichidan continuative",
+          "imperfective ichidan"
+        ]
+      ]
+    },
+    "うえかえれ": {
+      "verb": [
+        "extracted",
+        [
+          "ichidan hypothetical"
+        ]
+      ]
+    },
+    "うえかえろ": {
+      "verb": [
+        "extracted",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "うえかえよ": {
+      "verb": [
+        "extracted",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "うえかえない": {
+      "verb": [
+        "extracted",
+        [
+          "imperfective negative"
+        ]
+      ]
+    },
+    "うえかえよう": {
+      "verb": [
+        "extracted",
+        [
+          "imperfective volitional"
+        ]
+      ]
+    },
+    "うえかえます": {
+      "verb": [
+        "extracted",
+        [
+          "polite continuative"
+        ]
+      ]
+    },
+    "うえかえた": {
+      "verb": [
+        "extracted",
+        [
+          "past completive continuative"
+        ]
+      ]
+    },
+    "うえかえれば": {
+      "verb": [
+        "extracted",
+        [
+          "conditional hypothetical"
+        ]
+      ]
+    }
+  },
+  "このみ": {
+    "好み": {
+      "character": [
+        "inflection",
+        [
+          "redirected from 好み"
+        ]
+      ]
+    }
+  },
+  "なまえ": {
+    "名前": {
+      "character": [
+        "inflection",
+        [
+          "redirected from 名前"
+        ]
+      ]
+    }
+  },
+  "くどい": {
+    "諄い": {
+      "character": [
+        "inflection",
+        [
+          "redirected from 諄い"
+        ]
+      ]
+    }
+  },
+  "鉛粉": {
+    "えんぷん": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    },
+    "なまりふん": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "種種": {
+    "しゅじゅ": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    },
+    "しゅしゅ": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    },
+    "くさぐさ": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "つけくわえる": {
+    "つけくわえ": {
+      "verb": [
+        "extracted",
+        [
+          "ichidan continuative",
+          "imperfective ichidan"
+        ]
+      ]
+    },
+    "つけくわえれ": {
+      "verb": [
+        "extracted",
+        [
+          "ichidan hypothetical"
+        ]
+      ]
+    },
+    "つけくわえろ": {
+      "verb": [
+        "extracted",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "つけくわえよ": {
+      "verb": [
+        "extracted",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "つけくわえない": {
+      "verb": [
+        "extracted",
+        [
+          "imperfective negative"
+        ]
+      ]
+    },
+    "つけくわえよう": {
+      "verb": [
+        "extracted",
+        [
+          "imperfective volitional"
+        ]
+      ]
+    },
+    "つけくわえます": {
+      "verb": [
+        "extracted",
+        [
+          "polite continuative"
+        ]
+      ]
+    },
+    "つけくわえた": {
+      "verb": [
+        "extracted",
+        [
+          "past completive continuative"
+        ]
+      ]
+    },
+    "つけくわえれば": {
+      "verb": [
+        "extracted",
+        [
+          "conditional hypothetical"
+        ]
+      ]
+    }
+  },
+  "端役": {
+    "はやく": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "はやく": {
+    "速く": {
+      "character": [
+        "inflection",
+        [
+          "redirected from 速く"
+        ]
+      ]
+    }
+  },
+  "天罰覿面": {
+    "てんばつてきめん": {
+      "phrase": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "行法": {
+    "ぎょうほう": {
+      "noun": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "仮葬": {
+    "かそうする": {
+      "verb": [
+        "extracted",
+        [
+          "transliteration"
+        ]
+      ]
+    }
+  },
+  "植え替える": {
+    "植え替え": {
+      "verb": [
+        "postprocessed",
+        [
+          "ichidan continuative",
+          "imperfective ichidan"
+        ]
+      ]
+    },
+    "植え替えれ": {
+      "verb": [
+        "postprocessed",
+        [
+          "ichidan hypothetical"
+        ]
+      ]
+    },
+    "植え替えろ": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "植え替えよ": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "植え替えない": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperfective negative"
+        ]
+      ]
+    },
+    "植え替えよう": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperfective volitional"
+        ]
+      ]
+    },
+    "植え替えます": {
+      "verb": [
+        "postprocessed",
+        [
+          "polite continuative"
+        ]
+      ]
+    },
+    "植え替えた": {
+      "verb": [
+        "postprocessed",
+        [
+          "past completive continuative"
+        ]
+      ]
+    },
+    "植え替えれば": {
+      "verb": [
+        "postprocessed",
+        [
+          "conditional hypothetical"
+        ]
+      ]
+    }
+  },
+  "植え換える": {
+    "植え換え": {
+      "verb": [
+        "postprocessed",
+        [
+          "ichidan continuative",
+          "imperfective ichidan"
+        ]
+      ]
+    },
+    "植え換えれ": {
+      "verb": [
+        "postprocessed",
+        [
+          "ichidan hypothetical"
+        ]
+      ]
+    },
+    "植え換えろ": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "植え換えよ": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "植え換えない": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperfective negative"
+        ]
+      ]
+    },
+    "植え換えよう": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperfective volitional"
+        ]
+      ]
+    },
+    "植え換えます": {
+      "verb": [
+        "postprocessed",
+        [
+          "polite continuative"
+        ]
+      ]
+    },
+    "植え換えた": {
+      "verb": [
+        "postprocessed",
+        [
+          "past completive continuative"
+        ]
+      ]
+    },
+    "植え換えれば": {
+      "verb": [
+        "postprocessed",
+        [
+          "conditional hypothetical"
+        ]
+      ]
+    }
+  },
+  "付け加える": {
+    "付け加え": {
+      "verb": [
+        "postprocessed",
+        [
+          "ichidan continuative",
+          "imperfective ichidan"
+        ]
+      ]
+    },
+    "付け加えれ": {
+      "verb": [
+        "postprocessed",
+        [
+          "ichidan hypothetical"
+        ]
+      ]
+    },
+    "付け加えろ": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "付け加えよ": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperative ichidan"
+        ]
+      ]
+    },
+    "付け加えない": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperfective negative"
+        ]
+      ]
+    },
+    "付け加えよう": {
+      "verb": [
+        "postprocessed",
+        [
+          "imperfective volitional"
+        ]
+      ]
+    },
+    "付け加えます": {
+      "verb": [
+        "postprocessed",
+        [
+          "polite continuative"
+        ]
+      ]
+    },
+    "付け加えた": {
+      "verb": [
+        "postprocessed",
+        [
+          "past completive continuative"
+        ]
+      ]
+    },
+    "付け加えれば": {
+      "verb": [
+        "postprocessed",
+        [
+          "conditional hypothetical"
+        ]
+      ]
+    }
+  }
+}

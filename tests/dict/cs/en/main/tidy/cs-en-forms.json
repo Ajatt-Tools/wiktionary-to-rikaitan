@@ -1,0 +1,685 @@
+{
+  "zpráva": {
+    "zprávička": {
+      "noun": [
+        "extracted",
+        [
+          "diminutive"
+        ]
+      ]
+    },
+    "zprávy": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular",
+          "nominative/accusative/vocative plural"
+        ]
+      ]
+    },
+    "zpráv": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "zprávě": {
+      "noun": [
+        "extracted",
+        [
+          "dative/locative singular"
+        ]
+      ]
+    },
+    "zprávám": {
+      "noun": [
+        "extracted",
+        [
+          "dative plural"
+        ]
+      ]
+    },
+    "zprávu": {
+      "noun": [
+        "extracted",
+        [
+          "accusative singular"
+        ]
+      ]
+    },
+    "zprávo": {
+      "noun": [
+        "extracted",
+        [
+          "vocative singular"
+        ]
+      ]
+    },
+    "zprávách": {
+      "noun": [
+        "extracted",
+        [
+          "locative plural"
+        ]
+      ]
+    },
+    "zprávou": {
+      "noun": [
+        "extracted",
+        [
+          "instrumental singular"
+        ]
+      ]
+    },
+    "zprávami": {
+      "noun": [
+        "extracted",
+        [
+          "instrumental plural"
+        ]
+      ]
+    }
+  },
+  "přít": {
+    "přící": {
+      "verb": [
+        "extracted",
+        [
+          "active participle adjectival"
+        ]
+      ]
+    },
+    "proucí": {
+      "verb": [
+        "extracted",
+        [
+          "active participle adjectival"
+        ]
+      ]
+    },
+    "přu": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present indicative"
+        ]
+      ]
+    },
+    "přeme": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present imperative/indicative"
+        ]
+      ]
+    },
+    "přeš": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present indicative"
+        ]
+      ]
+    },
+    "přete": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative/indicative"
+        ]
+      ]
+    },
+    "při": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present imperative"
+        ]
+      ]
+    },
+    "pře": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine present transgressive",
+          "third-person singular present indicative"
+        ]
+      ]
+    },
+    "přou": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present indicative"
+        ]
+      ]
+    },
+    "přel": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine animate past participle",
+          "singular masculine inanimate past participle"
+        ]
+      ]
+    },
+    "přeli": {
+      "verb": [
+        "extracted",
+        [
+          "plural masculine animate past participle"
+        ]
+      ]
+    },
+    "přely": {
+      "verb": [
+        "extracted",
+        [
+          "plural feminine past participle",
+          "plural masculine inanimate past participle"
+        ]
+      ]
+    },
+    "přela": {
+      "verb": [
+        "extracted",
+        [
+          "plural neuter past active participle",
+          "singular feminine past active participle"
+        ]
+      ]
+    },
+    "přelo": {
+      "verb": [
+        "extracted",
+        [
+          "singular neuter past participle"
+        ]
+      ]
+    },
+    "pra": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine present transgressive"
+        ]
+      ]
+    },
+    "příc": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine neuter present transgressive"
+        ]
+      ]
+    },
+    "prouc": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine neuter present transgressive"
+        ]
+      ]
+    },
+    "příce": {
+      "verb": [
+        "extracted",
+        [
+          "plural present transgressive"
+        ]
+      ]
+    },
+    "prouce": {
+      "verb": [
+        "extracted",
+        [
+          "plural present transgressive"
+        ]
+      ]
+    }
+  },
+  "být": {
+    "jsoucí": {
+      "verb": [
+        "extracted",
+        [
+          "active participle adjectival"
+        ]
+      ]
+    },
+    "byvší": {
+      "verb": [
+        "extracted",
+        [
+          "active participle adjectival"
+        ]
+      ]
+    },
+    "bytí": {
+      "verb": [
+        "extracted",
+        [
+          "noun-from-verb"
+        ]
+      ]
+    },
+    "jsem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present indicative"
+        ]
+      ]
+    },
+    "jsme": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present indicative"
+        ]
+      ]
+    },
+    "buďme": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present imperative"
+        ]
+      ]
+    },
+    "jsi": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present indicative"
+        ]
+      ]
+    },
+    "jste": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present indicative"
+        ]
+      ]
+    },
+    "buď": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present imperative"
+        ]
+      ]
+    },
+    "buďte": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative"
+        ]
+      ]
+    },
+    "je": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present indicative"
+        ]
+      ]
+    },
+    "jest": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present indicative"
+        ]
+      ]
+    },
+    "jsou": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present indicative"
+        ]
+      ]
+    },
+    "byl": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine animate past participle",
+          "singular masculine inanimate past participle"
+        ]
+      ]
+    },
+    "byli": {
+      "verb": [
+        "extracted",
+        [
+          "plural masculine animate past participle"
+        ]
+      ]
+    },
+    "byly": {
+      "verb": [
+        "extracted",
+        [
+          "plural feminine past participle",
+          "plural masculine inanimate past participle"
+        ]
+      ]
+    },
+    "byla": {
+      "verb": [
+        "extracted",
+        [
+          "plural neuter past participle",
+          "singular feminine past participle"
+        ]
+      ]
+    },
+    "bylo": {
+      "verb": [
+        "extracted",
+        [
+          "singular neuter past participle"
+        ]
+      ]
+    },
+    "jsa": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine present transgressive"
+        ]
+      ]
+    },
+    "byv": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine past transgressive"
+        ]
+      ]
+    },
+    "jsouc": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine neuter present transgressive"
+        ]
+      ]
+    },
+    "byvši": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine neuter past transgressive"
+        ]
+      ]
+    },
+    "jsouce": {
+      "verb": [
+        "extracted",
+        [
+          "plural present transgressive"
+        ]
+      ]
+    },
+    "byvše": {
+      "verb": [
+        "extracted",
+        [
+          "plural past transgressive"
+        ]
+      ]
+    },
+    "bejt": {
+      "verb": [
+        "extracted",
+        [
+          "informal alternative"
+        ]
+      ]
+    },
+    "nebýt": {
+      "verb": [
+        "inflection",
+        [
+          "negative form"
+        ]
+      ]
+    }
+  },
+  "nebýt": {
+    "nejsoucí": {
+      "verb": [
+        "extracted",
+        [
+          "active participle adjectival"
+        ]
+      ]
+    },
+    "nebyvší": {
+      "verb": [
+        "extracted",
+        [
+          "active participle adjectival"
+        ]
+      ]
+    },
+    "nejsem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present indicative"
+        ]
+      ]
+    },
+    "nejsme": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present indicative"
+        ]
+      ]
+    },
+    "nebuďme": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present imperative"
+        ]
+      ]
+    },
+    "nejsi": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present indicative"
+        ]
+      ]
+    },
+    "nejste": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present indicative"
+        ]
+      ]
+    },
+    "nebuď": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present imperative"
+        ]
+      ]
+    },
+    "nebuďte": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative"
+        ]
+      ]
+    },
+    "není": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present indicative"
+        ]
+      ]
+    },
+    "nejsou": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present indicative"
+        ]
+      ]
+    },
+    "nebudu": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular"
+        ]
+      ]
+    },
+    "nebudeme": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural"
+        ]
+      ]
+    },
+    "nebudeš": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular"
+        ]
+      ]
+    },
+    "nebudete": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural"
+        ]
+      ]
+    },
+    "nebude": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular"
+        ]
+      ]
+    },
+    "nebudou": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural"
+        ]
+      ]
+    },
+    "nebyl": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine animate past participle",
+          "singular masculine inanimate past participle"
+        ]
+      ]
+    },
+    "nebyli": {
+      "verb": [
+        "extracted",
+        [
+          "plural masculine animate past participle"
+        ]
+      ]
+    },
+    "nebyly": {
+      "verb": [
+        "extracted",
+        [
+          "plural feminine past participle",
+          "plural masculine inanimate past participle"
+        ]
+      ]
+    },
+    "nebyla": {
+      "verb": [
+        "extracted",
+        [
+          "plural neuter past participle",
+          "singular feminine past participle"
+        ]
+      ]
+    },
+    "nebylo": {
+      "verb": [
+        "extracted",
+        [
+          "singular neuter past active participle"
+        ]
+      ]
+    },
+    "nejsa": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine present transgressive"
+        ]
+      ]
+    },
+    "nebyv": {
+      "verb": [
+        "extracted",
+        [
+          "singular masculine past transgressive"
+        ]
+      ]
+    },
+    "nejsouc": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine neuter present transgressive"
+        ]
+      ]
+    },
+    "nebyvši": {
+      "verb": [
+        "extracted",
+        [
+          "singular feminine neuter past transgressive"
+        ]
+      ]
+    },
+    "nejsouce": {
+      "verb": [
+        "extracted",
+        [
+          "plural present transgressive"
+        ]
+      ]
+    },
+    "nebyvše": {
+      "verb": [
+        "extracted",
+        [
+          "plural past transgressive"
+        ]
+      ]
+    }
+  }
+}

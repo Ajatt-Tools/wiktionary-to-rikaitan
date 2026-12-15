@@ -1,0 +1,270 @@
+{
+    "archaic": [
+        "",
+        "veraltet"
+    ],
+    "dated": [
+        "altmod",
+        "altmodisch"
+    ],
+    "outdated": [
+        "veralt",
+        "veraltende Bedeutung"
+    ],
+    "imperfective": [
+        "imperf",
+        "imperfektiv"
+    ],
+    "perfective": [
+        "perf",
+        "perfektiv"
+    ],
+    "with-accusative": [
+        "Akk",
+        "mit Akkusativ"
+    ],
+    "with-dative": [
+        "Dat",
+        "mit Dativ"
+    ],
+    "feminine": [
+        "Fem",
+        "Femininum"
+    ],
+    "masculine": [
+        "Mask",
+        "Maskulinum"
+    ],
+    "neuter": [
+        "Neut",
+        "Neutrum"
+    ],
+    "contraction": [
+        "Abkz",
+        "Abkürzung"
+    ],
+    "irregular": [
+        "unreg",
+        "unregelmäßig"
+    ],
+    "no-plural": [
+        "k-Pl",
+        "kein Plural"
+    ],
+    "plural only": [
+        "n-Pl",
+        "nur Plural"
+    ],
+    "singular": [
+        "Sing",
+        "Singular"
+    ],
+    "adjective": [
+        "Adj",
+        "Adjektiv"
+    ],
+    "adverb": [
+        "Adv",
+        "Adverb"
+    ],
+    "article": [
+        "Artik",
+        "Artikel"
+    ],
+    "conjunction": [
+        "Konj",
+        "Konjunktion"
+    ],
+    "interjection": [
+        "Int",
+        "Interjektion"
+    ],
+    "noun": [
+        "S",
+        "Substantiv"
+    ],
+    "numeral": [
+        "Num",
+        "Numerale"
+    ],
+    "phrase": [
+        "",
+        "Wortverbindung"
+    ],
+    "prefix": [
+        "Präf",
+        "Präfix"
+    ],
+    "preposition": [
+        "Präp",
+        "Präposition"
+    ],
+    "pronoun": [
+        "Pron",
+        "Pronomen"
+    ],
+    "particle": [
+        "Ptkl",
+        "Partikel"
+    ],
+    "suffix": [
+        "Suf",
+        "Suffix"
+    ],
+    "verb": [
+        "V",
+        "Verb"
+    ],
+    "intransitive verb": [
+        "Vi",
+        "intransitives Verb"
+    ],
+    "reflexive verb": [
+        "Vr",
+        "reflexives Verb"
+    ],
+    "transitive verb": [
+        "Vt",
+        "transitives Verb"
+    ],
+    "name": [
+        "Vorn",
+        "Vorname"
+    ],
+    "colloquial": [
+        "ums",
+        "umgangssprachlich"
+    ],
+    "derogatory": [
+        "abwert",
+        "abwertend"
+    ],
+    "jargon": [
+        "Fachspr",
+        "Fachsprache"
+    ],
+    "literary": [
+        "liter",
+        "literarisch"
+    ],
+    "vulgar": [
+        "",
+        "vulgär"
+    ],
+    "agriculture": [
+        "Landwirt",
+        "Landwirtschaft"
+    ],
+    "anatomy": [
+        "Anat",
+        "Anatomie"
+    ],
+    "biology": [
+        "Bio",
+        "Biologie"
+    ],
+    "chemistry": [
+        "Chem",
+        "Chemie"
+    ],
+    "computing": [
+        "Infor",
+        "Informatik"
+    ],
+    "ecclesiastical": [
+        "kirchl",
+        "kirchlich"
+    ],
+    "ecology": [
+        "Ökol",
+        "Ökologie"
+    ],
+    "economics": [
+        "Wirt",
+        "Wirtschaft"
+    ],
+    "electronics": [
+        "Elek",
+        "Elektronik"
+    ],
+    "geography": [
+        "Geogr",
+        "Geografie"
+    ],
+    "geology": [
+        "Geol",
+        "Geologie"
+    ],
+    "historical": [
+        "hist",
+        "historisch"
+    ],
+    "history": [
+        "Gesch",
+        "Geschichte"
+    ],
+    "law": [
+        "",
+        "Recht"
+    ],
+    "linguistics": [
+        "Ling",
+        "Linguistik"
+    ],
+    "mathematics": [
+        "Math",
+        "Mathematik"
+    ],
+    "medicine": [
+        "Med",
+        "Medizin"
+    ],
+    "military": [
+        "Mil",
+        "Militär"
+    ],
+    "mythology": [
+        "Myth",
+        "Mythologie"
+    ],
+    "philosophy": [
+        "Phil",
+        "Philosophie"
+    ],
+    "physics": [
+        "Phys",
+        "Physik"
+    ],
+    "politics": [
+        "Pol",
+        "Politik"
+    ],
+    "psychology": [
+        "Psy",
+        "Psychologie"
+    ],
+    "sports": [
+        "",
+        "Sport"
+    ],
+    "technology": [
+        "Tech",
+        "Technik"
+    ],
+    "zoology": [
+        "Zoo",
+        "Zoologie"
+    ],
+    "auxiliary": [
+        "Hvb",
+        "Hilfsverb"
+    ],
+    "figurative": [
+        "",
+        "übertragen"
+    ],
+    "literal": [
+        "",
+        "wörtlich"
+    ]
+}

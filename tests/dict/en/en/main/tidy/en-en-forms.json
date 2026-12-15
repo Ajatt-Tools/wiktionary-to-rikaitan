@@ -1,0 +1,217 @@
+{
+  "bring": {
+    "brings": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present"
+        ]
+      ]
+    },
+    "bringing": {
+      "verb": [
+        "extracted",
+        [
+          "present participle"
+        ]
+      ]
+    },
+    "brought": {
+      "verb": [
+        "extracted",
+        [
+          "first/second/third-person singular past",
+          "past participle/subjunctive",
+          "plural past"
+        ]
+      ]
+    }
+  },
+  "wain": {
+    "wains": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    }
+  },
+  "falcon": {
+    "falcons": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ],
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present"
+        ]
+      ]
+    },
+    "falconing": {
+      "verb": [
+        "extracted",
+        [
+          "present participle"
+        ]
+      ]
+    },
+    "falconed": {
+      "verb": [
+        "extracted",
+        [
+          "past participle"
+        ]
+      ]
+    }
+  },
+  "synonym": {
+    "synonyme": {
+      "noun": [
+        "altofsense",
+        [
+          "alt-of",
+          "archaic"
+        ]
+      ]
+    }
+  },
+  "synonyme": {
+    "synonymes": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    }
+  },
+  "participate": {
+    "participates": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present"
+        ]
+      ]
+    },
+    "participating": {
+      "verb": [
+        "extracted",
+        [
+          "present participle"
+        ]
+      ]
+    },
+    "participated": {
+      "verb": [
+        "extracted",
+        [
+          "past participle"
+        ]
+      ]
+    }
+  },
+  "peninsula": {
+    "peninsular": {
+      "noun": [
+        "altofsense",
+        [
+          "alt-of",
+          "misspelling"
+        ]
+      ]
+    }
+  },
+  "peninsular": {
+    "peninsulars": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    },
+    "peninsulares": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    }
+  },
+  "1920s": {
+    "1920's": {
+      "noun": [
+        "altofsense",
+        [
+          "alt-of",
+          "alternative",
+          "plural",
+          "plural-only"
+        ]
+      ]
+    }
+  },
+  "magical": {
+    "magicall": {
+      "adjective": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    },
+    "magyckal": {
+      "adjective": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
+  },
+  "bass": {
+    "basser": {
+      "adjective": [
+        "extracted",
+        [
+          "comparative"
+        ]
+      ]
+    },
+    "bassest": {
+      "adjective": [
+        "extracted",
+        [
+          "superlative"
+        ]
+      ]
+    },
+    "basses": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    }
+  },
+  "cephalo-": {
+    "cephal-": {
+      "prefix": [
+        "altofsense",
+        [
+          "alt-of",
+          "alternative",
+          "morpheme"
+        ]
+      ]
+    }
+  }
+}

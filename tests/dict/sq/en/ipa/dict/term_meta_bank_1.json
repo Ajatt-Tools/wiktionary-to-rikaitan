@@ -1,0 +1,69 @@
+[
+  [
+    "akull",
+    "ipa",
+    {
+      "reading": "akull",
+      "transcriptions": [
+        {
+          "ipa": "/ˈakuɫ/"
+        }
+      ]
+    }
+  ],
+  [
+    "gjuhë",
+    "ipa",
+    {
+      "reading": "gjuhë",
+      "transcriptions": [
+        {
+          "ipa": "/ˈɟuhə/",
+          "tags": [
+            "northern Tosk, Lab"
+          ]
+        },
+        {
+          "ipa": "[ˈɟ͡ʝũːh]",
+          "tags": [
+            "southern Gheg, central Gheg"
+          ]
+        },
+        {
+          "ipa": "[ˈɡjuː(h)]",
+          "tags": [
+            "Gheg",
+            "Northern"
+          ]
+        },
+        {
+          "ipa": "[ˈɡuː(h)]",
+          "tags": [
+            "Gheg",
+            "Northern"
+          ]
+        },
+        {
+          "ipa": "[ˈɡũː]",
+          "tags": [
+            "Kosovo"
+          ]
+        },
+        {
+          "ipa": "[ˈɡʎuhə]",
+          "tags": [
+            "Arbëresh",
+            "Arvanitika",
+            "Cham"
+          ]
+        },
+        {
+          "ipa": "[ˈɡʎuɣə]",
+          "tags": [
+            "Calabria"
+          ]
+        }
+      ]
+    }
+  ]
+]

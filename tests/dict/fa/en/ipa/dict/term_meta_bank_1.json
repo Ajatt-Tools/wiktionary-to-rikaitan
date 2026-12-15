@@ -1,0 +1,77 @@
+[
+  [
+    "ملک",
+    "ipa",
+    {
+      "reading": "malak",
+      "transcriptions": [
+        {
+          "ipa": "/ma.ˈlak/",
+          "tags": [
+            "classic"
+          ]
+        },
+        {
+          "ipa": "[mä.lák]",
+          "tags": [
+            "🇦🇫",
+            "formal",
+            "🇦🇫KA",
+            "Hazaragi",
+            "🇹🇯"
+          ]
+        },
+        {
+          "ipa": "[mæ.lǽkʰʲ]",
+          "tags": [
+            "🇮🇷",
+            "formal"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "فارسی",
+    "ipa",
+    {
+      "reading": "fārsī",
+      "transcriptions": [
+        {
+          "ipa": "/faːr.ˈsiː/",
+          "tags": [
+            "classic"
+          ]
+        },
+        {
+          "ipa": "[fɑːɾ.síː]",
+          "tags": [
+            "🇦🇫",
+            "formal",
+            "🇦🇫KA"
+          ]
+        },
+        {
+          "ipa": "[fɔːɾ.sí]",
+          "tags": [
+            "Hazaragi"
+          ]
+        },
+        {
+          "ipa": "[fɒːɹ.síː]",
+          "tags": [
+            "🇮🇷",
+            "formal"
+          ]
+        },
+        {
+          "ipa": "[fɔɾ.sí]",
+          "tags": [
+            "🇹🇯",
+            "formal"
+          ]
+        }
+      ]
+    }
+  ]
+]

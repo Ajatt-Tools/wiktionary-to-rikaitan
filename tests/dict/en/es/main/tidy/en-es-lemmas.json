@@ -1,0 +1,26 @@
+{
+  "fast": {
+    "": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "Rápido, veloz.": {},
+            "Adelantado.": {
+              "examples": [
+                {
+                  "text": "Your watch is some minutes fast",
+                  "translation": "Tu reloj va algunos minutos adelantado."
+                }
+              ]
+            },
+            "Firme, fijo, sólido.": {},
+            "Cachondo, entregado a los placeres.": {}
+          },
+          "etymology_text": "Del inglés medio fast, del inglés antiguo fæst.",
+          "wlink": "https://es.wiktionary.org/wiki/fast#English",
+          "klink": "https://kaikki.org/eswiktionary/All%20languages%20combined/meaning/f/fa/fast.html"
+        }
+      ]
+    }
+  }
+}

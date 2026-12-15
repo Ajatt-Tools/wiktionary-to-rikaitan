@@ -1,0 +1,70 @@
+{
+  "ملک": {
+    "malak": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "angel": {
+              "examples": [
+                {
+                  "text": "روز چرا چو آید کاعمال من بپرسد\nگرید ملک بصد درد از سوزهای هویم",
+                  "translation": "When the Day [of Judgment] when he inquires my deeds arrives, why\nDoes the angel weep from my laments' anguish with a hundredfold pain?",
+                  "bold_text_offsets": [
+                    [
+                      36,
+                      39
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      75,
+                      80
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "Borrowed from Arabic مَلَك (malak, “angel”).",
+          "head_info_text": "ملک • (malak) (plural ملائک (malâ'ek), Tajik spelling малак)",
+          "wlink": "https://en.wiktionary.org/wiki/ملک#Persian",
+          "klink": "https://kaikki.org/dictionary/Persian/meaning/م/مل/ملک.html"
+        }
+      ]
+    }
+  },
+  "فارسی": {
+    "fārsī": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "Persian (the language of modern Iran, Afghanistan and Tajikistan, and widely spoken in Uzbekistan; also its historical forms).": {
+              "examples": [
+                {
+                  "text": "برادر شوهرش فارسی بلده.",
+                  "translation": "Her husband's brother knows Persian.",
+                  "bold_text_offsets": [
+                    [
+                      12,
+                      17
+                    ]
+                  ]
+                }
+              ]
+            },
+            "synonym of فارس (fārs /fârs, “Persian (person)”)": {
+              "tags": [
+                "dialectal",
+                "uncommon"
+              ]
+            }
+          },
+          "etymology_text": "Etymology tree\nOld Persian 𐎱𐎠𐎼𐎿 (p-a-r-s /⁠pārs⁠/)\nMiddle Persian pʾls (/⁠pārs⁠/)\nMiddle Persian -yk' (/⁠-īg⁠/)\nMiddle Persian pʾlsyk' (/⁠pārsīg⁠/)\nEarly New Persian پَارْسِی (pārsī)\n▲\nArabic فَارِسِيّ (fārisiyy)influ.\nPersian فارسی\nInherited from Early New Persian پَارْسِی (pārsī), influenced by Arabic فَارِسِيّ (fārisiyy). By surface analysis, فارس (fārs /fârs, “Fars”) + ـی (-ī /-i, suffix forming adjectives). Compare Old Armenian պարսիկ (parsik), Sanskrit पारसिक (pārasika).",
+          "head_info_text": "فارسی • (fārsī / fârsi) (Tajik spelling форсӣ)",
+          "wlink": "https://en.wiktionary.org/wiki/فارسی#Persian",
+          "klink": "https://kaikki.org/dictionary/Persian/meaning/ف/فا/فارسی.html"
+        }
+      ]
+    }
+  }
+}

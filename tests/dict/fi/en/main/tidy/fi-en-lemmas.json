@@ -1,0 +1,240 @@
+{
+  "iso": {
+    "": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "big, large, great (of a great size)": {
+              "examples": [
+                {
+                  "text": "isoympyrä",
+                  "translation": "great circle",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ]
+                }
+              ]
+            },
+            "big, grown-up": {
+              "examples": [
+                {
+                  "text": "olet jo iso poika",
+                  "translation": "you're a big boy already",
+                  "bold_text_offsets": [
+                    [
+                      8,
+                      11
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      9,
+                      12
+                    ]
+                  ]
+                }
+              ]
+            },
+            "great (powerful; important; influential)": {
+              "examples": [
+                {
+                  "text": "Iso-Britannia",
+                  "translation": "Great Britain",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ]
+                }
+              ]
+            },
+            "grand (standing in the second or more remote degree of parentage)": {
+              "examples": [
+                {
+                  "text": "isoisä",
+                  "translation": "grandfather",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ]
+                },
+                {
+                  "text": "isoäiti",
+                  "translation": "grandmother",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ]
+                }
+              ]
+            },
+            "capital, uppercase, majuscule": {
+              "topics": [
+                "media",
+                "publishing",
+                "typography"
+              ],
+              "examples": [
+                {
+                  "text": "iso kirjain",
+                  "translation": "capital letter",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      7
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "synonyms": [
+            {
+              "word": "buli"
+            },
+            {
+              "word": "huomattava"
+            },
+            {
+              "word": "isokokoinen"
+            }
+          ],
+          "antonyms": [
+            {
+              "word": "pieni"
+            }
+          ],
+          "etymology_text": "From isä (“father”) + -o, through an earlier form isoi (attested in Agricola). SSA considers this word 'primarily western (Finnish)', although SMS remarks it is common in all dialect regions except Central and South Karelia. First attested as jso in c. 1401. The original senses probably were “father” as a noun, thence “big, grown-up, adult” as an adjective.",
+          "head_info_text": "iso (comparative isompi, superlative isoin)",
+          "wlink": "https://en.wiktionary.org/wiki/iso#Finnish",
+          "klink": "https://kaikki.org/dictionary/Finnish/meaning/i/is/iso.html"
+        }
+      ]
+    }
+  },
+  "pää": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "head (part of a body)": {
+              "examples": [
+                {
+                  "text": "ahtaa päähänsä",
+                  "translation": "to cram (information) into one's head, to study hard",
+                  "bold_text_offsets": [
+                    [
+                      6,
+                      14
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      22,
+                      37
+                    ]
+                  ]
+                }
+              ]
+            },
+            "head (leader, expert, e.g. of an organisation)": {},
+            "head (part in a machine)": {},
+            "end, tip (physical end, especially when there is no clear \"beginning\" and \"end\" but only two ends, and especially one that tapers to a single point)": {
+              "examples": [
+                {
+                  "text": "Near-synonym: pääty"
+                }
+              ]
+            },
+            "mood": {
+              "examples": [
+                {
+                  "text": "hyvällä päällä",
+                  "translation": "in a good mood",
+                  "bold_text_offsets": [
+                    [
+                      8,
+                      14
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      10,
+                      14
+                    ]
+                  ]
+                }
+              ]
+            },
+            "head (as a unit of length, especially of people)": {
+              "examples": [
+                {
+                  "text": "päätä pidempi",
+                  "translation": "one head taller",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      4,
+                      8
+                    ]
+                  ]
+                }
+              ]
+            },
+            "head (of mind, memory, thinking, intelligence)": {
+              "tags": [
+                "figuratively"
+              ]
+            }
+          },
+          "etymology_text": "From Proto-Finnic *pää (compare Estonian pea, Veps pä), from Proto-Finno-Ugric *päŋe (compare Erzya пе (pe), Komi-Zyrian пом (pom), Northern Mansi пуӈк (puňk), Hungarian fej, fő).",
+          "wlink": "https://en.wiktionary.org/wiki/pää#Finnish",
+          "klink": "https://kaikki.org/dictionary/Finnish/meaning/p/pä/pää.html"
+        }
+      ]
+    }
+  }
+}

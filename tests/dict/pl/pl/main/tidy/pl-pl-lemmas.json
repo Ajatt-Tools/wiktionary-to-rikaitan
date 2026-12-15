@@ -1,0 +1,172 @@
+{
+  "śnieg": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "opad w postaci kryształków lodu": {
+              "topics": [
+                "meteorology"
+              ],
+              "examples": [
+                {
+                  "text": "Wczoraj spadł pierwszy śnieg tej zimy.",
+                  "bold_text_offsets": [
+                    [
+                      23,
+                      28
+                    ]
+                  ]
+                }
+              ]
+            },
+            "śnieg (1.1) leżący na ziemi, przedmiotach": {
+              "examples": [
+                {
+                  "text": "Obiecałaś matce, że jej pomożesz w odgarnięciu śniegu.",
+                  "bold_text_offsets": [
+                    [
+                      47,
+                      53
+                    ]
+                  ]
+                }
+              ]
+            },
+            "zły obraz na ekranie telewizora": {
+              "tags": [
+                "colloquial",
+                "metaphoric"
+              ],
+              "topics": [
+                "technology"
+              ],
+              "examples": [
+                {
+                  "text": "Obudziło go mruganie śniegu na ekranie telewizora.",
+                  "bold_text_offsets": [
+                    [
+                      21,
+                      27
+                    ]
+                  ]
+                }
+              ]
+            },
+            "kokaina": {
+              "tags": [
+                "metaphoric",
+                "obsolete"
+              ]
+            }
+          },
+          "tags": [
+            "inanimate",
+            "masculine"
+          ],
+          "synonyms": [
+            {
+              "word": "gw. (Górny Śląsk) śniyg"
+            }
+          ],
+          "antonyms": [
+            {
+              "word": "deszcz"
+            },
+            {
+              "word": "słońce"
+            }
+          ],
+          "etymology_text": "prasł. *sněgъ < praindoeur. *snóygʷʰos < praindoeur. *sneygʷʰ- → śnieżyć\nod",
+          "wlink": "https://pl.wiktionary.org/wiki/śnieg#Polish",
+          "klink": "https://kaikki.org/plwiktionary/All%20languages%20combined/meaning/ś/śn/śnieg.html"
+        }
+      ]
+    }
+  },
+  "pobiec": {
+    "": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "przemieścić się do przodu, biegnąc": {
+              "examples": [
+                {
+                  "text": "Dzieci pobiegły przez pole, by powitać księdza.",
+                  "bold_text_offsets": [
+                    [
+                      7,
+                      15
+                    ]
+                  ]
+                }
+              ]
+            },
+            "pospiesznie udać się gdzieś lub po kogoś": {
+              "tags": [
+                "colloquial"
+              ],
+              "examples": [
+                {
+                  "text": "Pobiegnij po tatę i powiedz mu, że zepsuł się kran.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      9
+                    ]
+                  ]
+                }
+              ]
+            },
+            "(o spojrzeniu, myślach itp.) zwrócić się ku czemuś lub komuś": {
+              "tags": [
+                "literary"
+              ],
+              "examples": [
+                {
+                  "text": "Jego spojrzenie pobiegło w stronę zbliżającej się grupy urzędników.",
+                  "bold_text_offsets": [
+                    [
+                      16,
+                      24
+                    ]
+                  ]
+                }
+              ]
+            },
+            "(o drogach, szlakach, ulicach itp.) zostać wytyczonym w pewnym kierunku": {
+              "examples": [
+                {
+                  "text": "Nowa autostrada pobiegnie ku granicy z Białorusią.",
+                  "bold_text_offsets": [
+                    [
+                      16,
+                      25
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "tags": [
+            "intransitive",
+            "perfective"
+          ],
+          "synonyms": [
+            {
+              "word": "pognać"
+            },
+            {
+              "word": "polecieć"
+            },
+            {
+              "word": "popędzić"
+            }
+          ],
+          "wlink": "https://pl.wiktionary.org/wiki/pobiec#Polish",
+          "klink": "https://kaikki.org/plwiktionary/All%20languages%20combined/meaning/p/po/pobiec.html"
+        }
+      ]
+    }
+  }
+}

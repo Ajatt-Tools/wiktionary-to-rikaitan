@@ -1,0 +1,38 @@
+{
+  "ملک": {
+    "ملائک": {
+      "noun": [
+        "extracted",
+        [
+          "plural"
+        ]
+      ]
+    },
+    "малак": {
+      "noun": [
+        "extracted",
+        [
+          "Cyrillic Tajik"
+        ]
+      ]
+    }
+  },
+  "فارسی": {
+    "форсӣ": {
+      "noun": [
+        "extracted",
+        [
+          "Cyrillic Tajik"
+        ]
+      ]
+    },
+    "پارسی": {
+      "noun": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
+  }
+}

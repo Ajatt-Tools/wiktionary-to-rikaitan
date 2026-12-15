@@ -1,0 +1,84 @@
+{
+  "buneolas": {
+    "buneolais": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "bhuneolais": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular definite"
+        ]
+      ]
+    },
+    "mbuneolas": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular definite",
+          "eclipsis"
+        ]
+      ]
+    },
+    "bhuneolas": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular definite",
+          "lenition"
+        ]
+      ]
+    }
+  },
+  "crodh": {
+    "croidh": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular",
+          "nominative/dative plural definite"
+        ]
+      ]
+    },
+    "chroidh": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular definite"
+        ]
+      ]
+    },
+    "gcrodh": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular definite",
+          "eclipsis",
+          "genitive plural definite"
+        ]
+      ]
+    },
+    "chrodh": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular definite",
+          "lenition"
+        ]
+      ]
+    },
+    "crudh": {
+      "noun": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
+  }
+}

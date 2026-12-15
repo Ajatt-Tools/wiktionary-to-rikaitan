@@ -1,0 +1,870 @@
+{
+  "pflegen": {
+    "": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "providing care or service for someone/something": {
+              "tags": [
+                "class-4",
+                "strong",
+                "transitive",
+                "weak"
+              ],
+              "children": {
+                "to nurse; to care for someone in poor health": {
+                  "tags": [
+                    "class-4",
+                    "strong",
+                    "transitive",
+                    "weak"
+                  ],
+                  "topics": [
+                    "medicine",
+                    "sciences"
+                  ],
+                  "examples": [
+                    {
+                      "text": "jemanden gesund pflegen",
+                      "translation": "to nurse someone back to health",
+                      "bold_text_offsets": [
+                        [
+                          16,
+                          23
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          8
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "Kranke pflegen",
+                      "translation": "to care for the sick",
+                      "bold_text_offsets": [
+                        [
+                          7,
+                          14
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          11
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "to take care of, to tend to, to maintain": {
+                  "tags": [
+                    "class-4",
+                    "strong",
+                    "transitive",
+                    "weak"
+                  ],
+                  "examples": [
+                    {
+                      "text": "sein Äußeres pflegen",
+                      "translation": "to take care of one's appearance",
+                      "bold_text_offsets": [
+                        [
+                          13,
+                          20
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          15
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "die Zähne pflegen",
+                      "translation": "to take care of (one's) teeth",
+                      "bold_text_offsets": [
+                        [
+                          10,
+                          17
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          15
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "Der Gärtner pflegt den Garten.",
+                      "translation": "The gardener tends to the garden.",
+                      "bold_text_offsets": [
+                        [
+                          12,
+                          18
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          13,
+                          18
+                        ]
+                      ]
+                    }
+                  ],
+                  "children": {
+                    "[with genitive ‘something/someone’]": {
+                      "tags": [
+                        "archaic",
+                        "class-4",
+                        "intransitive",
+                        "strong",
+                        "transitive",
+                        "weak"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "to improve or care for something in an intellectual sense": {
+              "tags": [
+                "class-4",
+                "strong",
+                "weak"
+              ],
+              "children": {
+                "to cultivate; to foster; to nurture; to maintain": {
+                  "tags": [
+                    "class-4",
+                    "strong",
+                    "transitive",
+                    "weak"
+                  ],
+                  "examples": [
+                    {
+                      "text": "Freundschaften pflegen",
+                      "translation": "to cultivate friendships",
+                      "bold_text_offsets": [
+                        [
+                          15,
+                          22
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          12
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "Beziehungen pflegen",
+                      "translation": "to cultivate relationships",
+                      "bold_text_offsets": [
+                        [
+                          12,
+                          19
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          12
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "Künste und Wissenschaften pflegen",
+                      "translation": "to advance/promote the arts and sciences",
+                      "bold_text_offsets": [
+                        [
+                          26,
+                          33
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          10
+                        ],
+                        [
+                          11,
+                          18
+                        ]
+                      ]
+                    }
+                  ],
+                  "children": {
+                    "[with genitive ‘something’]": {
+                      "tags": [
+                        "class-4",
+                        "intransitive",
+                        "strong",
+                        "transitive",
+                        "weak"
+                      ],
+                      "examples": [
+                        {
+                          "text": "der Liebe pflegen",
+                          "translation": "to cultivate/nurture love",
+                          "bold_text_offsets": [
+                            [
+                              10,
+                              17
+                            ]
+                          ],
+                          "bold_translation_offsets": [
+                            [
+                              3,
+                              12
+                            ],
+                            [
+                              13,
+                              20
+                            ]
+                          ]
+                        },
+                        {
+                          "text": "der Ruhe pflegen",
+                          "translation": "to foster tranquility",
+                          "bold_text_offsets": [
+                            [
+                              9,
+                              16
+                            ]
+                          ],
+                          "bold_translation_offsets": [
+                            [
+                              3,
+                              9
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "expressing habituality": {
+              "tags": [
+                "class-4",
+                "strong",
+                "weak"
+              ],
+              "children": {
+                "to carry out regularly": {
+                  "tags": [
+                    "class-4",
+                    "strong",
+                    "transitive",
+                    "weak"
+                  ],
+                  "examples": [
+                    {
+                      "text": "Umgang pflegen",
+                      "translation": "to regularly be in contact",
+                      "bold_text_offsets": [
+                        [
+                          7,
+                          14
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          18
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "Geselligkeit pflegen",
+                      "translation": "to socialize regularly",
+                      "bold_text_offsets": [
+                        [
+                          13,
+                          20
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          13,
+                          22
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                "to perform habitually; to be accustomed (to); to be in the habit (of)": {
+                  "tags": [
+                    "class-4",
+                    "intransitive",
+                    "strong",
+                    "weak"
+                  ],
+                  "examples": [
+                    {
+                      "text": "Ich pflege zu laufen.",
+                      "translation": "I usually walk.",
+                      "bold_text_offsets": [
+                        [
+                          4,
+                          10
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          2,
+                          9
+                        ]
+                      ]
+                    },
+                    {
+                      "text": "Er pflegte zu reisen.",
+                      "translation": "He used to travel.",
+                      "bold_text_offsets": [
+                        [
+                          3,
+                          10
+                        ]
+                      ],
+                      "bold_translation_offsets": [
+                        [
+                          3,
+                          10
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "etymology_text": "From Middle High German phlëgen, from Old High German plëgan, from Proto-West Germanic *plehan.",
+          "head_info_text": "pflegen (weak, third-person singular present pflegt, past tense pflegte, past participle gepflegt, auxiliary haben)\npflegen (class 4 strong, third-person singular present pflegt, past tense pflog, past participle gepflogen, past subjunctive pflöge, auxiliary haben)",
+          "wlink": "https://en.wiktionary.org/wiki/pflegen#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/p/pf/pflegen.html"
+        }
+      ]
+    }
+  },
+  "Fuchs": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "fox (animal)": {
+              "tags": [
+                "masculine",
+                "strong"
+              ],
+              "examples": [
+                {
+                  "text": "Fuchs, du hast die Gans gestohlen. Gib sie wieder her!",
+                  "translation": "Fox, you've stolen the goose. Give it back here!",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                }
+              ]
+            },
+            "a clever or cunning person, sly fox": {
+              "tags": [
+                "informal",
+                "masculine",
+                "strong"
+              ],
+              "examples": [
+                {
+                  "text": "Er ist ein ganz schöner Fuchs.",
+                  "translation": "He is quite the sly fox.",
+                  "bold_text_offsets": [
+                    [
+                      24,
+                      29
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      16,
+                      23
+                    ]
+                  ]
+                }
+              ]
+            },
+            "redhead (a red-haired person)": {
+              "tags": [
+                "informal",
+                "masculine",
+                "strong"
+              ],
+              "examples": [
+                {
+                  "text": "Unser Paul ist ja ein kleiner Fuchs.",
+                  "translation": "Our Paul is a little redhead.",
+                  "bold_text_offsets": [
+                    [
+                      30,
+                      35
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      21,
+                      28
+                    ]
+                  ]
+                }
+              ]
+            },
+            "chestnut, sorrel horse (horse with a reddish-brown coat, mane and tail)": {
+              "tags": [
+                "masculine",
+                "strong"
+              ],
+              "topics": [
+                "equestrianism",
+                "hobbies",
+                "horses",
+                "lifestyle",
+                "pets",
+                "sports"
+              ]
+            },
+            "pledge (prospective member of a fraternity)": {
+              "tags": [
+                "masculine",
+                "strong"
+              ]
+            },
+            "a new recruit": {
+              "tags": [
+                "masculine",
+                "slang",
+                "strong"
+              ],
+              "topics": [
+                "government",
+                "military",
+                "politics",
+                "war"
+              ]
+            },
+            "the ace of diamonds in Doppelkopf, where it earns a side of players an extra point if they win it from the other side": {
+              "tags": [
+                "masculine",
+                "strong"
+              ],
+              "topics": [
+                "card-games",
+                "games"
+              ],
+              "examples": [
+                {
+                  "text": "Ich hatte nur vier Trümpfe und darunter beide Füchse.",
+                  "translation": "I had only four trumps and among them were both aces of diamonds.",
+                  "bold_text_offsets": [
+                    [
+                      46,
+                      52
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      48,
+                      64
+                    ]
+                  ]
+                }
+              ]
+            },
+            "a tank Transportpanzer Fuchs": {
+              "tags": [
+                "masculine",
+                "strong"
+              ],
+              "topics": [
+                "government",
+                "military",
+                "politics",
+                "war"
+              ]
+            },
+            "a form of sunscald on hops": {
+              "tags": [
+                "archaic",
+                "masculine",
+                "strong"
+              ]
+            },
+            "a fox in radiosport foxhunt": {
+              "tags": [
+                "masculine",
+                "strong"
+              ]
+            },
+            "any gold coin": {
+              "tags": [
+                "masculine",
+                "obsolete",
+                "strong"
+              ]
+            },
+            "tortoiseshell": {
+              "tags": [
+                "masculine",
+                "strong"
+              ],
+              "topics": [
+                "biology",
+                "entomology",
+                "natural-sciences"
+              ]
+            }
+          },
+          "etymology_text": "From Middle High German vuhs, from Old High German fuhs, from Proto-West Germanic *fuhs, from Proto-Germanic *fuhsaz, from Proto-Indo-European *púḱsos (“the tailed one”), from *puḱ- (“tail”). Cognate with English fox, Sanskrit पुच्छ (púccha).",
+          "head_info_text": "Fuchs m (strong, genitive Fuchses, plural Füchse, diminutive Füchslein n or Füchschen n, feminine Füchsin)",
+          "wlink": "https://en.wiktionary.org/wiki/Fuchs#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/F/Fu/Fuchs.html"
+        }
+      ]
+    }
+  },
+  "Herz": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "heart": {
+              "tags": [
+                "also",
+                "neuter",
+                "rare"
+              ]
+            },
+            "hearts": {
+              "tags": [
+                "also",
+                "neuter",
+                "rare"
+              ],
+              "topics": [
+                "card-games",
+                "games"
+              ]
+            },
+            "sweetheart, darling": {
+              "tags": [
+                "also",
+                "neuter",
+                "rare"
+              ]
+            }
+          },
+          "etymology_text": "PIE word\n *ḱḗr\nEtymology tree\nProto-Indo-European *ḱerd-\nProto-Indo-European *ḱérd\nProto-Germanic *hertô\nProto-West Germanic *hertā\nOld High German hërza\nMiddle High German hërze\nGerman Herz\nFrom Middle High German hërze, from Old High German hërza, from Proto-West Germanic *hertā, from Proto-Germanic *hertô (“heart”), from Proto-Indo-European *ḱḗr (“heart”).\nCognate with Dutch hart, English heart, Danish hjerte, Gothic 𐌷𐌰𐌹𐍂𐍄𐍉 (hairtō).",
+          "head_info_text": "Herz n (weak, genitive Herzens or (very rare) Herzes, plural Herzen, diminutive Herzchen n or Herzlein n or ((also) Ruhrpöttisch) Herzken n or Herzerl n)",
+          "wlink": "https://en.wiktionary.org/wiki/Herz#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/H/He/Herz.html"
+        }
+      ]
+    }
+  },
+  "Fahrer": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "agent noun of fahren; driver (person)": {
+              "tags": [
+                "agent",
+                "form-of",
+                "masculine",
+                "strong"
+              ]
+            }
+          },
+          "etymology_text": "fahren (“to drive”) + -er",
+          "head_info_text": "Fahrer m (strong, genitive Fahrers, plural Fahrer, feminine Fahrerin)",
+          "wlink": "https://en.wiktionary.org/wiki/Fahrer#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/F/Fa/Fahrer.html"
+        }
+      ]
+    }
+  },
+  "von": {
+    "": {
+      "preposition": [
+        {
+          "gloss_tree": {
+            "from": {
+              "examples": [
+                {
+                  "text": "Ich fahre von Köln nach Hamburg.",
+                  "translation": "I’m travelling from Cologne to Hamburg.",
+                  "bold_text_offsets": [
+                    [
+                      10,
+                      13
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      15,
+                      19
+                    ]
+                  ]
+                },
+                {
+                  "text": "Ich hab’s von meiner Schwester gehört.",
+                  "translation": "I heard it from my sister.",
+                  "bold_text_offsets": [
+                    [
+                      10,
+                      13
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      11,
+                      15
+                    ]
+                  ]
+                }
+              ]
+            },
+            "of, belonging to (often replacing genitive; see usage note below)": {
+              "examples": [
+                {
+                  "text": "das Auto von meinem Vater",
+                  "translation": "my father’s car / the car of my father",
+                  "bold_text_offsets": [
+                    [
+                      9,
+                      12
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      9,
+                      11
+                    ],
+                    [
+                      26,
+                      28
+                    ]
+                  ]
+                },
+                {
+                  "text": "das Auto meines Vaters"
+                }
+              ]
+            },
+            "by; denotes the agent in passive voice": {
+              "examples": [
+                {
+                  "text": "Das Hotel wird von der Firma bezahlt.",
+                  "translation": "The hotel is paid for by the company.",
+                  "bold_text_offsets": [
+                    [
+                      15,
+                      18
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      22,
+                      24
+                    ]
+                  ]
+                }
+              ]
+            },
+            "about, of (a topic)": {
+              "examples": [
+                {
+                  "text": "Er hat von seiner Jugend erzählt.",
+                  "translation": "He told about his youth.",
+                  "bold_text_offsets": [
+                    [
+                      7,
+                      10
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      8,
+                      13
+                    ]
+                  ]
+                },
+                {
+                  "text": "Von dem Nomine Substantivo, oder dem Hauptworte.",
+                  "translation": "About the substantive noun, or the [alternative term]. (headline)",
+                  "ref": "1796, Abraham Sahlstedt, Schwedische Grammatik nach dem Sprachgebrauch unserer Zeiten, Lübeck & Leipzig, page 259:",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      0,
+                      5
+                    ]
+                  ]
+                }
+              ]
+            },
+            "on, with (a resource)": {
+              "examples": [
+                {
+                  "text": "Von welchem Geld soll ich als Arbeitsloser in Urlaub fahren?",
+                  "translation": "Being unemployed, on what money should I go on holidays?",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      3
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      18,
+                      20
+                    ],
+                    [
+                      27,
+                      29
+                    ],
+                    [
+                      44,
+                      46
+                    ]
+                  ]
+                },
+                {
+                  "text": "Man kann nicht nur von Luft und Liebe leben.",
+                  "translation": "You can’t live on air and love alone. (proverb)",
+                  "bold_text_offsets": [
+                    [
+                      19,
+                      22
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      15,
+                      17
+                    ],
+                    [
+                      33,
+                      35
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "From Middle High German von(e) (“from”), from Old High German fon(a), alongside rarer northern fan(a). It is uncertain whether the High German o-vocalism continues an original Proto-Germanic *funē, comparable with Sanskrit पुनः- (punaḥ-), or whether it is an atonic alteration of Proto-West Germanic *fanā. In the latter case, possibly from Proto-Germanic *afa + *ana (equivalent to German ab + an). Cognate with Old Dutch fan (modern van), Old Saxon fan(a) (Low German van), Old Frisian fon, fan, all “from”.",
+          "wlink": "https://en.wiktionary.org/wiki/von#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/v/vo/von.html"
+        }
+      ]
+    }
+  },
+  "Base": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "A female cousin.": {
+              "tags": [
+                "archaic",
+                "feminine"
+              ]
+            },
+            "paternal aunt": {
+              "tags": [
+                "feminine",
+                "obsolete"
+              ]
+            }
+          },
+          "etymology_text": "From Middle High German base, from Old High German basa, from Proto-West Germanic *baswā, from Proto-Germanic *baswǭ (“father's sister; paternal aunt”). Compare Saterland Frisian Bääsje (“grandmother”), Dutch baas (“master; boss”). More at boss.",
+          "head_info_text": "Base f (genitive Base, plural Basen)",
+          "wlink": "https://en.wiktionary.org/wiki/Base#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/B/Ba/Base.html"
+        },
+        {
+          "gloss_tree": {
+            "base (compound that will neutralize an acid)": {
+              "tags": [
+                "feminine"
+              ],
+              "topics": [
+                "chemistry",
+                "natural-sciences",
+                "physical-sciences"
+              ]
+            }
+          },
+          "etymology_text": "19th c., backformation from Basen, plural of Basis, from Latin basis, from Ancient Greek βάσις (básis).",
+          "head_info_text": "Base f (genitive Base, plural Basen)",
+          "wlink": "https://en.wiktionary.org/wiki/Base#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/B/Ba/Base.html"
+        }
+      ]
+    }
+  },
+  "gegenüber": {
+    "": {
+      "preposition": [
+        {
+          "gloss_tree": {
+            "opposite": {},
+            "to, toward, towards": {
+              "examples": [
+                {
+                  "text": "Schlecht gezahlt, bin ich doch freigebig und hilfsbereit gegenüber den Armen.",
+                  "translation": "Badly paid, I am still generous and helpful toward the poor.",
+                  "ref": "1917, Franz Kafka, Ein Landarzt, page 21:",
+                  "bold_text_offsets": [
+                    [
+                      57,
+                      66
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      44,
+                      50
+                    ]
+                  ]
+                }
+              ]
+            },
+            "compared to": {},
+            "vis-à-vis, in dealings with, in dealing with, towards": {}
+          },
+          "etymology_text": "gegen + über",
+          "wlink": "https://en.wiktionary.org/wiki/gegenüber#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/g/ge/gegenüber.html"
+        }
+      ]
+    }
+  }
+}

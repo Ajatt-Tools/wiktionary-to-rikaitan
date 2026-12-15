@@ -1,0 +1,88 @@
+{
+  "vivir": {
+    "": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to live; to be alive": {
+              "tags": [
+                "intransitive"
+              ]
+            },
+            "to make a living, to live on": {
+              "tags": [
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "Vive de migas, nada más.",
+                  "translation": "He/she lives on crumbs, nothing more.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      7,
+                      15
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to live in, reside, inhabit": {
+              "tags": [
+                "intransitive"
+              ],
+              "examples": [
+                {
+                  "text": "Vive en la casa roja.",
+                  "translation": "He/she lives in the red house.",
+                  "bold_text_offsets": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      7,
+                      15
+                    ]
+                  ]
+                },
+                {
+                  "text": "La pobrecita vive con dos hermanas crueles.",
+                  "translation": "The poor girl lives with two cruel sisters.",
+                  "bold_text_offsets": [
+                    [
+                      13,
+                      17
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      14,
+                      19
+                    ]
+                  ]
+                }
+              ]
+            },
+            "to experience, to live through": {
+              "tags": [
+                "transitive"
+              ]
+            }
+          },
+          "etymology_text": "From Old Spanish bevir, bivir, vevir, viver, inherited from Latin vīvere. Compare Ladino bivir, Portuguese viver.",
+          "head_info_text": "vivir (first-person singular present vivo, first-person singular preterite viví, past participle vivido)",
+          "wlink": "https://en.wiktionary.org/wiki/vivir#Spanish",
+          "klink": "https://kaikki.org/dictionary/Spanish/meaning/v/vi/vivir.html"
+        }
+      ]
+    }
+  }
+}

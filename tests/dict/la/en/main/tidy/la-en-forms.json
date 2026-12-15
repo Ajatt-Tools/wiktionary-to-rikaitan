@@ -1,0 +1,2700 @@
+{
+  "fama": {
+    "fāmae": {
+      "noun": [
+        "extracted",
+        [
+          "genitive/dative singular",
+          "nominative/vocative plural"
+        ]
+      ]
+    },
+    "fāmārum": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "fāmīs": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative plural"
+        ]
+      ]
+    },
+    "fāmam": {
+      "noun": [
+        "extracted",
+        [
+          "accusative singular"
+        ]
+      ]
+    },
+    "fāmās": {
+      "noun": [
+        "extracted",
+        [
+          "accusative plural"
+        ]
+      ]
+    },
+    "fāmā": {
+      "noun": [
+        "extracted",
+        [
+          "ablative singular"
+        ]
+      ]
+    },
+    "fāma": {
+      "noun": [
+        "extracted",
+        [
+          "vocative singular"
+        ]
+      ]
+    }
+  },
+  "lego": {
+    "legere": {
+      "verb": [
+        "extracted",
+        [
+          "present active infinitive",
+          "second-person singular present imperative passive",
+          "second-person singular present passive indicative"
+        ]
+      ]
+    },
+    "lēgī": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "lēctum": {
+      "verb": [
+        "extracted",
+        [
+          "accusative noun-from-verb supine"
+        ]
+      ]
+    },
+    "legō": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present active indicative"
+        ]
+      ]
+    },
+    "legis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present active indicative"
+        ]
+      ]
+    },
+    "legit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present active indicative"
+        ]
+      ]
+    },
+    "legimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present active indicative"
+        ]
+      ]
+    },
+    "legitis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present active indicative"
+        ]
+      ]
+    },
+    "legunt": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present active indicative"
+        ]
+      ]
+    },
+    "legēbam": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect active indicative"
+        ]
+      ]
+    },
+    "legēbās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect active indicative"
+        ]
+      ]
+    },
+    "legēbat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect active indicative"
+        ]
+      ]
+    },
+    "legēbāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect active indicative"
+        ]
+      ]
+    },
+    "legēbātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect active indicative"
+        ]
+      ]
+    },
+    "legēbant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active indicative"
+        ]
+      ]
+    },
+    "legam": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future active indicative",
+          "first-person singular present active subjunctive"
+        ]
+      ]
+    },
+    "legēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future active indicative"
+        ]
+      ]
+    },
+    "leget": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future active indicative"
+        ]
+      ]
+    },
+    "legēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future active indicative"
+        ]
+      ]
+    },
+    "legētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future active indicative"
+        ]
+      ]
+    },
+    "legent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future active indicative"
+        ]
+      ]
+    },
+    "lēgistī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "lēgit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "lēgimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "lēgistis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "lēgērunt": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "lēgēre": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "lēgeram": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "lēgerās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "lēgerat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "lēgerāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "lēgerātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "lēgerant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "lēgerō": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future perfect active indicative"
+        ]
+      ]
+    },
+    "lēgeris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future perfect active indicative"
+        ]
+      ]
+    },
+    "lēgerit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future perfect active indicative",
+          "third-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgerimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future perfect active indicative"
+        ]
+      ]
+    },
+    "lēgeritis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future perfect active indicative"
+        ]
+      ]
+    },
+    "lēgerint": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future perfect active indicative",
+          "third-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "legor": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present passive indicative"
+        ]
+      ]
+    },
+    "legeris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present passive indicative"
+        ]
+      ]
+    },
+    "legitur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present passive indicative"
+        ]
+      ]
+    },
+    "legimur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present passive indicative"
+        ]
+      ]
+    },
+    "legiminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative passive",
+          "second-person plural present passive indicative"
+        ]
+      ]
+    },
+    "leguntur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present passive indicative"
+        ]
+      ]
+    },
+    "legēbar": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "legēbāris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "legēbāre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "legēbātur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "legēbāmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect passive indicative"
+        ]
+      ]
+    },
+    "legēbāminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect passive indicative"
+        ]
+      ]
+    },
+    "legēbantur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect passive indicative"
+        ]
+      ]
+    },
+    "legar": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future passive indicative",
+          "first-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "legēris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future passive indicative"
+        ]
+      ]
+    },
+    "legēre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future passive indicative"
+        ]
+      ]
+    },
+    "legētur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future passive indicative"
+        ]
+      ]
+    },
+    "legēmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future passive indicative"
+        ]
+      ]
+    },
+    "legēminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future passive indicative"
+        ]
+      ]
+    },
+    "legentur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future passive indicative"
+        ]
+      ]
+    },
+    "lēctus + present active indicative of sum": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive indicative"
+        ]
+      ]
+    },
+    "lēctus + imperfect active indicative of sum": {
+      "verb": [
+        "extracted",
+        [
+          "pluperfect passive indicative"
+        ]
+      ]
+    },
+    "lēctus + future active indicative of sum": {
+      "verb": [
+        "extracted",
+        [
+          "future perfect passive indicative"
+        ]
+      ]
+    },
+    "legās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present active subjunctive"
+        ]
+      ]
+    },
+    "legat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present active subjunctive"
+        ]
+      ]
+    },
+    "legāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present active subjunctive"
+        ]
+      ]
+    },
+    "legātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present active subjunctive"
+        ]
+      ]
+    },
+    "legant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present active subjunctive"
+        ]
+      ]
+    },
+    "legerem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect active subjunctive"
+        ]
+      ]
+    },
+    "legerēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect active subjunctive"
+        ]
+      ]
+    },
+    "legeret": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect active subjunctive"
+        ]
+      ]
+    },
+    "legerēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect active subjunctive"
+        ]
+      ]
+    },
+    "legerētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect active subjunctive"
+        ]
+      ]
+    },
+    "legerent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgerim": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgerīs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgerīmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgerītis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgissem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgissēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgisset": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgissēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgissētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "lēgissent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "legāris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "legāre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "legātur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "legāmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present passive subjunctive"
+        ]
+      ]
+    },
+    "legāminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present passive subjunctive"
+        ]
+      ]
+    },
+    "legantur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present passive subjunctive"
+        ]
+      ]
+    },
+    "legerer": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "legerēris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "legerēre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "legerētur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "legerēmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "legerēminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "legerentur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "lēctus + present active subjunctive of sum": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive subjunctive"
+        ]
+      ]
+    },
+    "lēctus + imperfect active subjunctive of sum": {
+      "verb": [
+        "extracted",
+        [
+          "pluperfect passive subjunctive"
+        ]
+      ]
+    },
+    "lege": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present imperative active"
+        ]
+      ]
+    },
+    "legite": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative active"
+        ]
+      ]
+    },
+    "legitō": {
+      "verb": [
+        "extracted",
+        [
+          "second/third-person singular future imperative active"
+        ]
+      ]
+    },
+    "legitōte": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future imperative active"
+        ]
+      ]
+    },
+    "leguntō": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future imperative active"
+        ]
+      ]
+    },
+    "legitor": {
+      "verb": [
+        "extracted",
+        [
+          "second/third-person singular future imperative passive"
+        ]
+      ]
+    },
+    "leguntor": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future imperative passive"
+        ]
+      ]
+    },
+    "legī": {
+      "verb": [
+        "extracted",
+        [
+          "present passive infinitive"
+        ]
+      ]
+    },
+    "legēns": {
+      "verb": [
+        "extracted",
+        [
+          "present active participle"
+        ]
+      ]
+    },
+    "lēctūrum esse": {
+      "verb": [
+        "extracted",
+        [
+          "future active infinitive"
+        ]
+      ]
+    },
+    "lēctum īrī": {
+      "verb": [
+        "extracted",
+        [
+          "future passive infinitive"
+        ]
+      ]
+    },
+    "lēctūrus": {
+      "verb": [
+        "extracted",
+        [
+          "future active participle"
+        ]
+      ]
+    },
+    "legendus": {
+      "verb": [
+        "extracted",
+        [
+          "future passive participle"
+        ]
+      ]
+    },
+    "legundus": {
+      "verb": [
+        "extracted",
+        [
+          "future passive participle"
+        ]
+      ]
+    },
+    "lēgisse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect active infinitive"
+        ]
+      ]
+    },
+    "lēctum esse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive infinitive"
+        ]
+      ]
+    },
+    "lēctus": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive participle"
+        ]
+      ]
+    },
+    "lēctum fore": {
+      "verb": [
+        "extracted",
+        [
+          "future perfect passive infinitive"
+        ]
+      ]
+    },
+    "lēctūrum fuisse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect active infinitive potential"
+        ]
+      ]
+    },
+    "legendī": {
+      "verb": [
+        "extracted",
+        [
+          "genitive gerund noun-from-verb"
+        ]
+      ]
+    },
+    "legendō": {
+      "verb": [
+        "extracted",
+        [
+          "dative/ablative gerund noun-from-verb"
+        ]
+      ]
+    },
+    "legendum": {
+      "verb": [
+        "extracted",
+        [
+          "accusative gerund noun-from-verb"
+        ]
+      ]
+    },
+    "lēctū": {
+      "verb": [
+        "extracted",
+        [
+          "ablative noun-from-verb supine"
+        ]
+      ]
+    }
+  },
+  "lilium": {
+    "līliī": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "līlī": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular"
+        ]
+      ]
+    },
+    "līlia": {
+      "noun": [
+        "extracted",
+        [
+          "nominative/accusative/vocative plural"
+        ]
+      ]
+    },
+    "līliōrum": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "līliō": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative singular"
+        ]
+      ]
+    },
+    "līliīs": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative plural"
+        ]
+      ]
+    },
+    "līlium": {
+      "noun": [
+        "extracted",
+        [
+          "accusative/vocative singular"
+        ]
+      ]
+    }
+  },
+  "rectus": {
+    "rēcta": {
+      "verb": [
+        "extracted",
+        [
+          "nominative/accusative/vocative plural neuter",
+          "nominative/vocative singular feminine"
+        ]
+      ]
+    },
+    "rēctum": {
+      "verb": [
+        "extracted",
+        [
+          "accusative singular masculine",
+          "nominative/accusative/vocative singular neuter"
+        ]
+      ]
+    },
+    "rēctior": {
+      "verb": [
+        "extracted",
+        [
+          "comparative"
+        ]
+      ]
+    },
+    "rēctissimus": {
+      "verb": [
+        "extracted",
+        [
+          "superlative"
+        ]
+      ]
+    },
+    "rēctē": {
+      "verb": [
+        "extracted",
+        [
+          "adverb"
+        ]
+      ]
+    },
+    "rēctus": {
+      "verb": [
+        "extracted",
+        [
+          "nominative singular masculine"
+        ]
+      ]
+    },
+    "rēctī": {
+      "verb": [
+        "extracted",
+        [
+          "genitive singular masculine/neuter",
+          "nominative/vocative plural masculine"
+        ]
+      ]
+    },
+    "rēctae": {
+      "verb": [
+        "extracted",
+        [
+          "genitive/dative singular feminine",
+          "nominative/vocative plural feminine"
+        ]
+      ]
+    },
+    "rēctōrum": {
+      "verb": [
+        "extracted",
+        [
+          "genitive plural masculine/neuter"
+        ]
+      ]
+    },
+    "rēctārum": {
+      "verb": [
+        "extracted",
+        [
+          "genitive plural feminine"
+        ]
+      ]
+    },
+    "rēctō": {
+      "verb": [
+        "extracted",
+        [
+          "dative/ablative singular masculine/neuter"
+        ]
+      ]
+    },
+    "rēctīs": {
+      "verb": [
+        "extracted",
+        [
+          "dative/ablative plural masculine feminine neuter"
+        ]
+      ]
+    },
+    "rēctam": {
+      "verb": [
+        "extracted",
+        [
+          "accusative singular feminine"
+        ]
+      ]
+    },
+    "rēctōs": {
+      "verb": [
+        "extracted",
+        [
+          "accusative plural masculine"
+        ]
+      ]
+    },
+    "rēctās": {
+      "verb": [
+        "extracted",
+        [
+          "accusative plural feminine"
+        ]
+      ]
+    },
+    "rēctā": {
+      "verb": [
+        "extracted",
+        [
+          "ablative singular feminine"
+        ]
+      ]
+    },
+    "rēcte": {
+      "verb": [
+        "extracted",
+        [
+          "vocative singular masculine"
+        ]
+      ]
+    }
+  },
+  "domus": {
+    "domūs": {
+      "noun": [
+        "extracted",
+        [
+          "genitive singular",
+          "nominative/accusative/vocative plural"
+        ]
+      ]
+    },
+    "domī": {
+      "noun": [
+        "extracted",
+        [
+          "genitive/locative singular"
+        ]
+      ]
+    },
+    "domuum": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "domōrum": {
+      "noun": [
+        "extracted",
+        [
+          "genitive plural"
+        ]
+      ]
+    },
+    "domuī": {
+      "noun": [
+        "extracted",
+        [
+          "dative singular"
+        ]
+      ]
+    },
+    "domō": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative singular"
+        ]
+      ]
+    },
+    "domibus": {
+      "noun": [
+        "extracted",
+        [
+          "dative/ablative plural"
+        ]
+      ]
+    },
+    "domum": {
+      "noun": [
+        "extracted",
+        [
+          "accusative singular"
+        ]
+      ]
+    },
+    "domōs": {
+      "noun": [
+        "extracted",
+        [
+          "accusative plural"
+        ]
+      ]
+    },
+    "domū": {
+      "noun": [
+        "extracted",
+        [
+          "ablative singular"
+        ]
+      ]
+    },
+    "demus": {
+      "noun": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
+  },
+  "cogito": {
+    "cōgitāre": {
+      "verb": [
+        "extracted",
+        [
+          "present active infinitive",
+          "second-person singular present imperative passive",
+          "second-person singular present passive indicative"
+        ]
+      ]
+    },
+    "cōgitāvī": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitātum": {
+      "verb": [
+        "extracted",
+        [
+          "accusative noun-from-verb supine"
+        ]
+      ]
+    },
+    "cōgitō": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present active indicative"
+        ]
+      ]
+    },
+    "cōgitās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present active indicative"
+        ]
+      ]
+    },
+    "cōgitat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present active indicative"
+        ]
+      ]
+    },
+    "cōgitāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural perfect active indicative",
+          "first-person plural present active indicative"
+        ]
+      ]
+    },
+    "cōgitātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present active indicative"
+        ]
+      ]
+    },
+    "cōgitant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present active indicative"
+        ]
+      ]
+    },
+    "cōgitābam": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitābās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitābat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitābāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitābātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitābant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitābō": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future active indicative"
+        ]
+      ]
+    },
+    "cōgitābis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future active indicative"
+        ]
+      ]
+    },
+    "cōgitābit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future active indicative"
+        ]
+      ]
+    },
+    "cōgitābimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future active indicative"
+        ]
+      ]
+    },
+    "cōgitābitis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future active indicative"
+        ]
+      ]
+    },
+    "cōgitābunt": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future active indicative"
+        ]
+      ]
+    },
+    "cōgitāvistī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāstī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāvit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāt": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāvimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāvistis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāstis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāvērunt": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārunt": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāvēre": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāveram": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāram": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārās": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārat": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārāmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārātis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārant": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural pluperfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverō": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārō": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāveris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future perfect active indicative",
+          "second-person singular present passive indicative"
+        ]
+      ]
+    },
+    "cōgitāverit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future perfect active indicative",
+          "third-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārit": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future perfect active indicative",
+          "third-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāverimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitārimus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāveritis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāritis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future perfect active indicative"
+        ]
+      ]
+    },
+    "cōgitāverint": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future perfect active indicative",
+          "third-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārint": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future perfect active indicative",
+          "third-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitor": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present passive indicative"
+        ]
+      ]
+    },
+    "cōgitātur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present passive indicative"
+        ]
+      ]
+    },
+    "cōgitāmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present passive indicative"
+        ]
+      ]
+    },
+    "cōgitāminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative passive",
+          "second-person plural present passive indicative"
+        ]
+      ]
+    },
+    "cōgitantur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present passive indicative"
+        ]
+      ]
+    },
+    "cōgitābar": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābāris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābāre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābātur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābāmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābāminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābantur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitābor": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future passive indicative"
+        ]
+      ]
+    },
+    "cōgitāberis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future passive indicative"
+        ]
+      ]
+    },
+    "cōgitābere": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular future passive indicative"
+        ]
+      ]
+    },
+    "cōgitābitur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular future passive indicative"
+        ]
+      ]
+    },
+    "cōgitābimur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural future passive indicative"
+        ]
+      ]
+    },
+    "cōgitābiminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future passive indicative"
+        ]
+      ]
+    },
+    "cōgitābuntur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future passive indicative"
+        ]
+      ]
+    },
+    "cōgitātus + present active indicative of sum": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitātus + imperfect active indicative of sum": {
+      "verb": [
+        "extracted",
+        [
+          "pluperfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitātus + future active indicative of sum": {
+      "verb": [
+        "extracted",
+        [
+          "future perfect passive indicative"
+        ]
+      ]
+    },
+    "cōgitem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present active subjunctive"
+        ]
+      ]
+    },
+    "cōgitēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present active subjunctive"
+        ]
+      ]
+    },
+    "cōgitet": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present active subjunctive"
+        ]
+      ]
+    },
+    "cōgitēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present active subjunctive"
+        ]
+      ]
+    },
+    "cōgitētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present active subjunctive"
+        ]
+      ]
+    },
+    "cōgitent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāret": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāverim": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārim": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāverīs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārīs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāverīmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārīmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāverītis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitārītis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural perfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāvissem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāssem": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāvissēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāssēs": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāvisset": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāsset": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāvissēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāssēmus": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāvissētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāssētis": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāvissent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgitāssent": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural pluperfect active subjunctive"
+        ]
+      ]
+    },
+    "cōgiter": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitēris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitēre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitētur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitēmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitēminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitentur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārer": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārēris": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārēre": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārētur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārēmur": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārēminī": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitārentur": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitātus + present active subjunctive of sum": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitātus + imperfect active subjunctive of sum": {
+      "verb": [
+        "extracted",
+        [
+          "pluperfect passive subjunctive"
+        ]
+      ]
+    },
+    "cōgitā": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present imperative active"
+        ]
+      ]
+    },
+    "cōgitāte": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural present imperative active"
+        ]
+      ]
+    },
+    "cōgitātō": {
+      "verb": [
+        "extracted",
+        [
+          "second/third-person singular future imperative active"
+        ]
+      ]
+    },
+    "cōgitātōte": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural future imperative active"
+        ]
+      ]
+    },
+    "cōgitantō": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future imperative active"
+        ]
+      ]
+    },
+    "cōgitātor": {
+      "verb": [
+        "extracted",
+        [
+          "second/third-person singular future imperative passive"
+        ]
+      ]
+    },
+    "cōgitantor": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural future imperative passive"
+        ]
+      ]
+    },
+    "cōgitārī": {
+      "verb": [
+        "extracted",
+        [
+          "present passive infinitive"
+        ]
+      ]
+    },
+    "cōgitāns": {
+      "verb": [
+        "extracted",
+        [
+          "present active participle"
+        ]
+      ]
+    },
+    "cōgitātūrum esse": {
+      "verb": [
+        "extracted",
+        [
+          "future active infinitive"
+        ]
+      ]
+    },
+    "cōgitātum īrī": {
+      "verb": [
+        "extracted",
+        [
+          "future passive infinitive"
+        ]
+      ]
+    },
+    "cōgitātūrus": {
+      "verb": [
+        "extracted",
+        [
+          "future active participle"
+        ]
+      ]
+    },
+    "cōgitandus": {
+      "verb": [
+        "extracted",
+        [
+          "future passive participle"
+        ]
+      ]
+    },
+    "cōgitāvisse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect active infinitive"
+        ]
+      ]
+    },
+    "cōgitāsse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect active infinitive"
+        ]
+      ]
+    },
+    "cōgitātum esse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive infinitive"
+        ]
+      ]
+    },
+    "cōgitātus": {
+      "verb": [
+        "extracted",
+        [
+          "perfect passive participle"
+        ]
+      ]
+    },
+    "cōgitātum fore": {
+      "verb": [
+        "extracted",
+        [
+          "future perfect passive infinitive"
+        ]
+      ]
+    },
+    "cōgitātūrum fuisse": {
+      "verb": [
+        "extracted",
+        [
+          "perfect active infinitive potential"
+        ]
+      ]
+    },
+    "cōgitandī": {
+      "verb": [
+        "extracted",
+        [
+          "genitive gerund noun-from-verb"
+        ]
+      ]
+    },
+    "cōgitandō": {
+      "verb": [
+        "extracted",
+        [
+          "dative/ablative gerund noun-from-verb"
+        ]
+      ]
+    },
+    "cōgitandum": {
+      "verb": [
+        "extracted",
+        [
+          "accusative gerund noun-from-verb"
+        ]
+      ]
+    },
+    "cōgitātū": {
+      "verb": [
+        "extracted",
+        [
+          "ablative noun-from-verb supine"
+        ]
+      ]
+    }
+  },
+  "lente": {
+    "lentius": {
+      "adverb": [
+        "extracted",
+        [
+          "comparative"
+        ]
+      ]
+    },
+    "lentissimē": {
+      "adverb": [
+        "extracted",
+        [
+          "superlative"
+        ]
+      ]
+    }
+  },
+  "pulcher": {
+    "pulchra": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative/vocative plural neuter",
+          "nominative/vocative singular feminine"
+        ]
+      ]
+    },
+    "pulchrum": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative singular masculine",
+          "nominative/accusative/vocative singular neuter"
+        ]
+      ]
+    },
+    "pulchrior": {
+      "adjective": [
+        "extracted",
+        [
+          "comparative"
+        ]
+      ]
+    },
+    "pulcherrimus": {
+      "adjective": [
+        "extracted",
+        [
+          "superlative"
+        ]
+      ]
+    },
+    "pulchrē": {
+      "adjective": [
+        "extracted",
+        [
+          "adverb"
+        ]
+      ]
+    },
+    "in -er": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative singular masculine"
+        ]
+      ]
+    },
+    "pulchrī": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive singular masculine/neuter",
+          "nominative/vocative plural masculine"
+        ]
+      ]
+    },
+    "pulchrae": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive/dative singular feminine",
+          "nominative/vocative plural feminine"
+        ]
+      ]
+    },
+    "pulchrōrum": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive plural masculine/neuter"
+        ]
+      ]
+    },
+    "pulchrārum": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive plural feminine"
+        ]
+      ]
+    },
+    "pulchrō": {
+      "adjective": [
+        "extracted",
+        [
+          "dative/ablative singular masculine/neuter"
+        ]
+      ]
+    },
+    "pulchrīs": {
+      "adjective": [
+        "extracted",
+        [
+          "dative/ablative plural masculine feminine neuter"
+        ]
+      ]
+    },
+    "pulchram": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative singular feminine"
+        ]
+      ]
+    },
+    "pulchrōs": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative plural masculine"
+        ]
+      ]
+    },
+    "pulchrās": {
+      "adjective": [
+        "extracted",
+        [
+          "accusative plural feminine"
+        ]
+      ]
+    },
+    "pulchrā": {
+      "adjective": [
+        "extracted",
+        [
+          "ablative singular feminine"
+        ]
+      ]
+    },
+    "pulcer": {
+      "adjective": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    },
+    "polcher": {
+      "adjective": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    },
+    "polcer": {
+      "adjective": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
+  }
+}
