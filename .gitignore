@@ -1,5 +1,7 @@
 /target
 /site
+/.venv/
+/.cache/
 
 # There should not be code/assets in data
 /data
