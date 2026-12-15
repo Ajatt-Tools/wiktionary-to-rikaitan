@@ -1,9 +1,10 @@
 [package]
-name = "wtr"
+# The crates.io name "wtr" belongs to another project. Keep the existing library and CLI names.
+name = "wtr-builder"
 version = "26.12.15"
 edition = "2024"
 description = "Rikaitan-compatible dictionaries from wikitionary data"
-license = "MIT"
+license = "AGPL-3.0-or-later"
 repository = "https://github.com/Ajatt-Tools/wiktionary-to-rikaitan"
 readme = "README.md"
 

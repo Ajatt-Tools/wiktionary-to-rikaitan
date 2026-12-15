@@ -14,7 +14,7 @@ use crate::{
 };
 
 #[derive(Debug, Parser)]
-#[command(version)]
+#[command(name = "wtr", version)]
 pub struct Cli {
     #[command(subcommand)]
     pub command: Command,

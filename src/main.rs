@@ -15,7 +15,8 @@ fn init_logger(verbose: bool) {
     let filter = EnvFilter::try_from_default_env().unwrap_or_else(|_| {
         if verbose {
             // Only we are set to debug. ureq and other libs stay the same.
-            EnvFilter::new(format!("{}=debug", env!("CARGO_PKG_NAME")))
+            // Both tracing targets use the crate name "wtr", not the package name "wtr-builder".
+            EnvFilter::new(format!("{}=debug", env!("CARGO_CRATE_NAME")))
         } else {
             EnvFilter::new("warn")
         }
