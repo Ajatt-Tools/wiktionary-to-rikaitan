@@ -72,7 +72,8 @@ fn size_of(path: &Path) -> u64 {
         .into_iter()
         .filter_map(Result::ok)
         .filter_map(|entry| entry.metadata().ok())
-        .filter(std::fs::Metadata::is_file)
+        // walkdir 3 returns its own metadata type instead of std::fs::Metadata.
+        .filter(|metadata| metadata.is_file())
         .map(|metadata| metadata.len())
         .sum()
 }
@@ -407,4 +408,25 @@ pub fn make_dict_from_db<D: Dictionary + DQuery>(
         target,
         sizes,
     }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::size_of;
+    use std::{env, fs, io, process};
+
+    /// Release sizes count file contents for both single archives and directory trees.
+    #[test]
+    fn measure_release_files() -> io::Result<()> {
+        let root = env::temp_dir().join(format!("wtr-size-{}", process::id()));
+        fs::create_dir(&root)?;
+        let archive = root.join("dictionary.zip");
+        fs::write(&archive, b"abc")?;
+        fs::create_dir(root.join("nested"))?;
+        fs::write(root.join("nested/index.json"), b"{}")?;
+
+        assert_eq!(size_of(&archive), 3);
+        assert_eq!(size_of(&root), 5);
+        fs::remove_dir_all(root)
+    }
 }
