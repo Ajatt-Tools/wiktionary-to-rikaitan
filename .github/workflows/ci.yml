@@ -18,7 +18,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Install Rust toolchain
+      - name: Install Crablang toolchain
         uses: dtolnay/rust-toolchain@stable
 
       - name: Cache dependencies
@@ -38,7 +38,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Install Rust toolchain (with rustfmt)
+      - name: Install Crablang toolchain (with rustfmt)
         uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt
