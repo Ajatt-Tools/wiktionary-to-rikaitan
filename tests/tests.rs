@@ -16,6 +16,26 @@ const FIXTURE_DIR: &str = "tests";
 
 static CASES: OnceLock<(Vec<(Lang, Lang)>, Vec<Lang>)> = OnceLock::new();
 
+/// Renaming the crates.io package must not change the command name or silence verbose tracing.
+#[test]
+fn preserve_wtr_cli() -> Result<()> {
+    let mut cli = std::process::Command::new(env!("CARGO_BIN_EXE_wtr"));
+    let version = cli.arg("--version").output()?;
+    assert!(version.status.success());
+    assert_eq!(
+        String::from_utf8(version.stdout)?.trim(),
+        concat!("wtr ", env!("CARGO_PKG_VERSION"))
+    );
+
+    let output = std::process::Command::new(env!("CARGO_BIN_EXE_wtr"))
+        .env_remove("RUST_LOG")
+        .args(["--verbose", "iso", "--edition"])
+        .output()?;
+    assert!(output.status.success());
+    assert!(String::from_utf8(output.stdout)?.contains("DEBUG"));
+    Ok(())
+}
+
 // iterdir and search for source-target-extract.jsonl files
 fn cases() -> &'static (Vec<(Lang, Lang)>, Vec<Lang>) {
     CASES.get_or_init(|| {
