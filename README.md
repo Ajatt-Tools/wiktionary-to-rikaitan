@@ -1,7 +1,7 @@
 ## wiktionary to rikaitan (wtr)
 
 [![Build status](https://github.com/Ajatt-Tools/wiktionary-to-rikaitan/workflows/ci/badge.svg)](https://github.com/Ajatt-Tools/wiktionary-to-rikaitan/actions)
-[![Crates.io](https://img.shields.io/crates/v/wtr.svg)](https://crates.io/crates/wtr)
+[![Crates.io](https://img.shields.io/crates/v/wtr-builder.svg)](https://crates.io/crates/wtr-builder)
 [![Chat](https://img.shields.io/badge/chat-join-green.svg)](https://tatsumoto-ren.github.io/blog/join-our-community.html)
 [![Patreon](https://img.shields.io/badge/donate-black?logo=monero)](https://ajatt.top/blog/donating-to-tatsumoto.html)
 
@@ -11,10 +11,12 @@ Converted dictionaries can be found on the [downloads](https://Ajatt-Tools.githu
 
 ## Usage
 
+The `wtr-builder` package installs the `wtr` command.
+
 This example use German (de) to English (en).
 
 ```console
-$ cargo install wtr
+$ cargo install wtr-builder
 $ wtr main de en
 ...
 ✓ Wrote rikaitan dict @ data/dict/de/en/wtr-de-en.zip (20.94 MB)
