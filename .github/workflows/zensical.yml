@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -29,6 +31,18 @@ jobs:
       # A remote build cannot see pages generated in the maintainer's checkout.
       - name: Generate documentation
         run: python3 scripts/generate_docs.py
+
+      # Manual runs can target a tag. Only commit generated pages back to branches.
+      - name: Commit generated documentation
+        if: github.ref_type == 'branch'
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
+        with:
+          branch: ${{ github.ref_name }}
+          file_pattern: docs/download.md docs/language.md
+          commit_message: Update generated documentation
+          commit_user_name: GitHub Actions
+          commit_user_email: noreply@github.com
+          commit_author: GitHub <noreply@github.com>
 
       # Zensical recommends clean CI builds without a persistent build cache.
       - name: Build site
