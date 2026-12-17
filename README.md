@@ -3,7 +3,8 @@
 [![Build status](https://github.com/Ajatt-Tools/wiktionary-to-rikaitan/workflows/ci/badge.svg)](https://github.com/Ajatt-Tools/wiktionary-to-rikaitan/actions)
 [![Crates.io](https://img.shields.io/crates/v/wtr-builder.svg)](https://crates.io/crates/wtr-builder)
 [![Chat](https://img.shields.io/badge/chat-join-green.svg)](https://tatsumoto-ren.github.io/blog/join-our-community.html)
-[![Patreon](https://img.shields.io/badge/donate-black?logo=monero)](https://ajatt.top/blog/donating-to-tatsumoto.html)
+[![Patreon](https://img.shields.io/badge/support-developer-orange?logo=monero)](https://ajatt.top/blog/donating-to-tatsumoto.html)
+[![Channel](https://shields.io/badge/channel-subscribe-blue?logo=telegram&color=3faee8)](https://t.me/ajatt_tools)
 
 Converts wiktionary data from [kaikki](https://kaikki.org/) ([wiktextract](https://github.com/tatuylonen/wiktextract)) to [rikaitan](https://github.com/Ajatt-Tools/rikaitan)-compatible dictionaries.
 
