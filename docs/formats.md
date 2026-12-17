@@ -2,11 +2,11 @@
 
 The full list of available formats can be seen in the CLI passing the `--help` flag.
 
-| Format | Requires extra tools | Downloads | Used in |
-|--------|----------------------|-----------|---------|
-| `rikaitan` | ❌ | ✅ | Rikaitan |
-| `mdict` | ❌ | ✅ | GoldenDict-ng |
-| `stardict` | ❌ | ❌ | KOReader |
+| Format     | Requires extra tools | Downloads | Used in                                                            |
+|------------|----------------------|-----------|--------------------------------------------------------------------|
+| `rikaitan` | ❌                   | ✅        | [Rikaitan](https://rikaitan.ajatt.top/)                            |
+| `mdict`    | ❌                   | ✅        | [GoldenDict-ng](https://ajatt.top/blog/setting-up-goldendict.html) |
+| `stardict` | ❌                   | ❌        | [KOReader](https://ajatt.top/blog/reading-books.html#koreader)     |
 
 The remaining values (`html`, `ir`, `debug-forms`, `skip`) are debugging aids.
 
