@@ -9,7 +9,7 @@
 
 To add some custom css, follow the instructions from this [issue](https://github.com/Ajatt-Tools/wiktionary-to-rikaitan/issues/244):
 
-1. Open your Rikaitan settings
+1. Open your [Rikaitan](https://rikaitan.github.io/) settings
 2. Ensure `Advanced` is enabled at the bottom left
 3. Select the `Appearance` section
 4. Select the option `Configure custom CSS…`

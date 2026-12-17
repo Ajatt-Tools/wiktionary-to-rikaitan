@@ -355,7 +355,7 @@
 
 <div class="dl-results"></div>
 
-!!! tip "You can import a dictionary directly to Rikaitan by pasting the URL into "Import from URLs" (requires **Advanced** settings)"
+!!! tip "You can import a dictionary directly to [Rikaitan](https://rikaitan.github.io/) by pasting the URL into "Import from URLs" (requires **Advanced** settings)"
 
 Files are hosted [here](https://huggingface.co/datasets/tatsumoto/wtr-release), where you can also see the calendar version (calver) of the dictionaries.
 

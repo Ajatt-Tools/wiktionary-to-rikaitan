@@ -1,6 +1,6 @@
 ## How to update a dictionary
 
-wtr dictionaries are updatable, so a new release can be fetched from Rikaitan without reimporting anything:
+wtr dictionaries are updatable, so a new release can be fetched from [Rikaitan](https://rikaitan.github.io/) without reimporting anything:
 
 1. Open Rikaitan settings, go to "Dictionaries"
 2. Click "Check for updates"

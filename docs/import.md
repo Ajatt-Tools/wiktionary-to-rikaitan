@@ -1,4 +1,4 @@
-To import a wtr dictionary to Rikaitan you can either:
+To import a wtr dictionary to [Rikaitan](https://rikaitan.github.io/) you can either:
 
 1. [Download](download.md) the .zip file
 2. Open Rikaitan settings
