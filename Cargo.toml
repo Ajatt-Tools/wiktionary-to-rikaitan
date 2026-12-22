@@ -45,7 +45,7 @@ rkyv = { version = "0.8.18" }
 rayon = { version = "1.12.0", default-features = false }
 rusqlite = { version = "0.44.0", default-features = false, features = ["bundled"] }
 walkdir = { version = "3.1.1", default-features = false }
-maud = { version = "0.27.0", default-features = false }
+maud = { version = "0.28.0", default-features = false }
 # rikaigloss = { path = "../rikaigloss/" }
 rikaigloss = "26.12.15"
 
