@@ -8,7 +8,7 @@
 
 Converts wiktionary data from [kaikki](https://kaikki.org/) ([wiktextract](https://github.com/tatuylonen/wiktextract)) to [rikaitan](https://github.com/Ajatt-Tools/rikaitan)-compatible dictionaries.
 
-Converted dictionaries can be found on the [downloads](https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/download/) page.
+Converted dictionaries can be found on the [downloads](https://wtr.ajatt.top/download/) page.
 
 ## Usage
 
@@ -23,9 +23,9 @@ $ wtr main de en
 ✓ Wrote rikaitan dict @ data/dict/de/en/wtr-de-en.zip (20.94 MB)
 ```
 
-A list of supported languages isos can be found [here](https://Ajatt-Tools.github.io/wiktionary-to-rikaitan/language/).
+A list of supported languages isos can be found [here](https://wtr.ajatt.top/language/).
 
-For more information, see the [documentation](https://Ajatt-Tools.github.io/wiktionary-to-rikaitan).
+For more information, see the [documentation](https://wtr.ajatt.top/).
 
 For [publishing dictionaries](docs/release.md), install [uv](https://docs.astral.sh/uv/)
 and run `scripts/release.py --help` from the repository root.
